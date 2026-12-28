@@ -1,1 +1,174 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgPEVTUDMyU2Vydm8uaD4KI2luY2x1ZGUgPFdpRmkuaD4KI2luY2x1ZGUgPFB1YlN1YkNsaWVudC5oPgojaW5jbHVkZSA8QXJkdWlub0pzb24uaD4KCiNkZWZpbmUgRDMgMTQgCiNkZWZpbmUgRDQgMjcgCiNkZWZpbmUgRDUgMjYgCiNkZWZpbmUgRDYgMzMgCiNkZWZpbmUgc3cxIDMyCiNkZWZpbmUgc3cyIDM5IAoKU2Vydm8gbXlzZXJ2bzsKaW50IHNlcnZvUGluID0gMjU7CmludCBkb29yX3N0YXQgPSAwIDsgCmNvbnN0IGNoYXIgKndpZmlfTmFtZSA9ICJZT1VSX1dJRklfU1NJRCI7IApjb25zdCBjaGFyICp3aWZpX3Bhc3N3b3JkID0gIllPVVJfV0lGSV9QQVNTV09SRCI7IAp2b2lkIGNvbm5lY3Rfd2lmaSgpewogIFdpRmkubW9kZShXSUZJX1NUQSk7CiAgV2lGaS5zZXRBdXRvUmVjb25uZWN0KHRydWUpOwoKICBXaUZpLmJlZ2luKHdpZmlfTmFtZSAsd2lmaV9wYXNzd29yZCkgOyAKICB3aGlsZSghV2lGaS5pc0Nvbm5lY3RlZCgpKQogIHsKICAgIGRpZ2l0YWxXcml0ZShENiwhZGlnaXRhbFJlYWQoRDYpKTsKICAgIGRlbGF5KDIwMCk7CiAgICBTZXJpYWwucHJpbnQoIi4iKTsKICB9CiAgZGlnaXRhbFdyaXRlKEQ2LEhJR0gpOwp9CmNvbnN0IGNoYXIgKm1xdHRfc2VydmVyX2FkZHJlc3MgPSAibXF0dC5ubGVjbG91ZC5jb20iOyAKY29uc3QgaW50IG1xdHRfc2VydmVyX3BvcnQgPSAxODgzOyAKY29uc3QgY2hhciAqbXF0dF9jbGllbnRJRCA9ICJZT1VSX0RFVklDRV9JRCI7IApjb25zdCBjaGFyICptcXR0X3VzZXJfbmFtZSA9ICJZT1VSX0NMT1VEX1VTRVJfSUQiOyAKY29uc3QgY2hhciAqbXF0dF91c2VyX3Bhc3N3b3JkID0gIllPVVJfTVFUVF9QQVNTV09SRCI7IApjb25zdCBjaGFyICptcXR0X1B1YlRvcGljID0gIi9zeXMvWU9VUl9DTE9VRF9VU0VSX0lEL1lPVVJfREVWSUNFX0lEL3NlbnNvci9kYXRhcyI7CmNvbnN0IGNoYXIgKm1xdHRfU3ViVG9waWMgPSAiL3N5cy9ZT1VSX0NMT1VEX1VTRVJfSUQvWU9VUl9ERVZJQ0VfSUQvc2Vuc29yL2NtZHJlcSI7CldpRmlDbGllbnQgRXNwMzJUY3BDbGllbnQgOyAKUHViU3ViQ2xpZW50IG1xdHQoRXNwMzJUY3BDbGllbnQpIDsKSnNvbkRvY3VtZW50IGRvYyA7IAp2b2lkIG1xdHRfcHVibGlzaF9wYXlsb2FkKCkKewogU3RyaW5nIHB1Ymxpc2hfUGF5bG9hZCA9ICJ7XCJkYXRhdHlwZVwiOjEsXCJkYXRhc1wiOntcImxpZ2h0XCI6MTExLFwiZG9vclwiOjB9LFwibXNnaWRcIjoxMjN9IjsKCiBkaWdpdGFsV3JpdGUoRDQsT1VUUFVUKTsKIGRlc2VyaWFsaXplSnNvbihkb2MscHVibGlzaF9QYXlsb2FkKTsKCiBkb2NbImRhdGFzIl1bImRvb3IiXSA9IGRvb3Jfc3RhdCA7IAoKICBwdWJsaXNoX1BheWxvYWQuY2xlYXIoKTsKICBzZXJpYWxpemVKc29uKGRvYyxwdWJsaXNoX1BheWxvYWQpOyAKICBtcXR0LnB1Ymxpc2gobXF0dF9QdWJUb3BpYyxwdWJsaXNoX1BheWxvYWQuY19zdHIoKSk7CiAgZGlnaXRhbFdyaXRlKEQ0LExPVyk7Cn0Kdm9pZCBtcXR0X3JlY3ZfY2FsbGJhY2soY2hhciAqdG9waWMsIHVpbnQ4X3QgKnBheWxvYWQsIHVuc2lnbmVkIGludCBsZW5ndGgpCnsKICBkZXNlcmlhbGl6ZUpzb24oZG9jLHBheWxvYWQpOyAKICBpZihkb2NbImFwaXRhZyJdID09ICJkb29yIikgICAgICAgICAgICAgIAogIHsKICAgIGlmIChkb2NbImRhdGEiXSA9PSAwKSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgewogICAgICBkaWdpdGFsV3JpdGUoRDMsIExPVyk7ICAgICAKICAgICAgU2VyaWFsLnByaW50bG4oIuS6keW5s+WPsOi/nOeoi+aOp+WItjrlhbPpl6giKTsKICAgICAgLy8g5LuOMOW6pui9rOWIsDE1MOW6pgogICAgICBmb3IgKGludCBwb3MgPSA0MDsgcG9zIDw9IDE4MDsgcG9zICs9IDEpIHsKICAgICAgICBteXNlcnZvLndyaXRlKHBvcyk7ICAgICAgICAgICAgICAvLyDlkb3ku6ToiLXmnLrovazliLDmjIflrprop5LluqYKICAgICAgICBkZWxheSgxNSk7ICAgICAgICAgICAgICAgICAgICAgICAvLyDnrYnlvoUxNeavq+enkuiuqeiIteacuui9rOWIsOaMh+WumuS9jee9rgogICAgICB9CiAgICAgIGRvb3Jfc3RhdCA9MCA7IAogICAgfQogICAgZWxzZSBpZiAoZG9jWyJkYXRhIl0gPT0gMSkgICAgICAgICAgICAgICAKICAgIHsKICAgICAgZGlnaXRhbFdyaXRlKEQzLCBISUdIKTsgCiAgICAgIFNlcmlhbC5wcmludGxuKCLkupHlubPlj7Dov5znqIvmjqfliLY65byA6ZeoIik7CiAgICAgIGZvciAoaW50IHBvcyA9IDE4MDsgcG9zID49IDQyOyBwb3MgLT0gMSkgewogICAgICAgIG15c2Vydm8ud3JpdGUocG9zKTsgICAgICAgICAgICAgIC8vIOWRveS7pOiIteacuui9rOWIsOaMh+WumuinkuW6pgogICAgICAgIGRlbGF5KDE1KTsgICAgICAgICAgICAgICAgICAgICAgIC8vIOetieW+hTE15q+r56eS6K6p6Ii15py66L2s5Yiw5oyH5a6a5L2N572uCiAgICAgIH0KICAgICAgZG9vcl9zdGF0ID0gIDEgOyAKICAgIH0KICB9CiAgU2VyaWFsLnByaW50KCIyMjIiKTsKfQp2b2lkIG1xdHRfc3Vic2NyaWJlX3RvcGljKCkKewogIG1xdHQuc2V0Q2FsbGJhY2sobXF0dF9yZWN2X2NhbGxiYWNrKTsKICBpZihtcXR0LnN1YnNjcmliZShtcXR0X1N1YlRvcGljKSA9PSB0cnVlKQogIHsKICAgIFNlcmlhbC5wcmludGxuKCLorqLpmIXkuLvpopjmiJDlip8hIik7CiAgfQogIGVsc2UKICB7CiAgICBTZXJpYWwucHJpbnRsbigi6K6i6ZiF5Li76aKY5aSx6LSlISIpOwogIH0KCn0Kdm9pZCBtcXR0X2Nvbm5lY3RfaW90X2Nsb3VkKCkKewogIG1xdHQuc2V0U2VydmVyKG1xdHRfc2VydmVyX2FkZHJlc3MsbXF0dF9zZXJ2ZXJfcG9ydCk7CiAgaWYoIW1xdHQuY29ubmVjdGVkKCkpCiAgewogICAgU2VyaWFsLnByaW50bG4oIuato+WcqOi/nuaOpU1RVFTmnI3liqHlmagiKTsKICAgIGlmKG1xdHQuY29ubmVjdChtcXR0X2NsaWVudElELG1xdHRfdXNlcl9uYW1lLG1xdHRfdXNlcl9wYXNzd29yZCkgPT0gZmFsc2UpCiAgICB7CiAgICAgIGRpZ2l0YWxXcml0ZShENSxMT1cpOwogICAgICBTZXJpYWwucHJpbnRsbigi6K6+5aSH6L+e5o6lTVFUVOacjeWKoeWZqOWksei0pSEiKTsKICAgICAgcmV0dXJuIDsgCiAgICB9CiAgICBlbHNlCiAgICB7CiAgICAgIG1xdHRfc3Vic2NyaWJlX3RvcGljKCk7CiAgICB9CiAgICAKCiAgfQogIGRpZ2l0YWxXcml0ZShENSxISUdIKTsKICBTZXJpYWwucHJpbnRsbigi6K6+5aSH6L+e5o6lTVFUVOacjeWKoeWZqOaIkOWKnyEiKTsKfQp2b2lkIGluaXRfaW8oKQp7CiAgcGluTW9kZShEMyxPVVRQVVQpOwogIHBpbk1vZGUoRDQsT1VUUFVUKTsKICBwaW5Nb2RlKEQ1LE9VVFBVVCk7CiAgcGluTW9kZShENixPVVRQVVQpOwp9CnZvaWQgc2V0dXAoKQp7CiAgaW5pdF9pbygpOwogIFNlcmlhbC5iZWdpbigxMTUyMDApOwogIG15c2Vydm8uYXR0YWNoKHNlcnZvUGluLCA1MDAsIDI1MDApOyAvLyDorr7nva7oiLXmnLrmjqfliLbohJrkvY3vvIzlubborr7nva7mnIDlsI/kuI7mnIDlpKfohInlrr0KICBjb25uZWN0X3dpZmkoKTsKICBtcXR0X2Nvbm5lY3RfaW90X2Nsb3VkKCk7Cn0KaW50IGNvdW50ID0gMCA7IAppbnQgcmVzdGFydF9jb3VudCA9IDAgOyAKdm9pZCBsb29wKCkKewogIGlmKG1xdHQuY29ubmVjdGVkKCkpCiAgewogICAgbXF0dC5sb29wKCk7CiAgICBkZWxheSg1KTsKICAgIGNvdW50Kys7CiAgICBpZihjb3VudCA9PSAxMDAwKQogICAgewogICAgICBtcXR0X3B1Ymxpc2hfcGF5bG9hZCgpOwogICAgICByZXN0YXJ0X2NvdW50Kys7CiAgICAgIGNvdW50ID0gMCA7IAogICAgfQogIH0KICBlbHNlewogICAgZGVsYXkoNTAwMCk7CiAgICBFU1AucmVzdGFydCgpOwogIH0KICBpZihyZXN0YXJ0X2NvdW50ID09IDcyMCkKICB7CiAgICByZXN0YXJ0X2NvdW50ID0gMCA7IAogICAgRVNQLnJlc3RhcnQoKTsKICB9Cn0Kdm9pZCBkb29yX29wZW5fY2xvc2UoKQp7CiAgICAvLyDku44w5bqm6L2s5YiwMTgw5bqmCiAgICBmb3IgKGludCBwb3MgPSAwOyBwb3MgPD0gMTgwOyBwb3MgKz0gMSkgewogICAgICBteXNlcnZvLndyaXRlKHBvcyk7ICAgICAgICAgICAgICAvLyDlkb3ku6ToiLXmnLrovazliLDmjIflrprop5LluqYKICAgICAgZGVsYXkoMTUpOyAgICAgICAgICAgICAgICAgICAgICAgLy8g562J5b6FMTXmr6vnp5LorqnoiLXmnLrovazliLDmjIflrprkvY3nva4KICAgIH0KICAKICAgIC8vIOS7jjE4MOW6pui9rOWIsDDluqYKICAgIGZvciAoaW50IHBvcyA9IDE4MDsgcG9zID49IDA7IHBvcyAtPSAxKSB7CiAgICAgIG15c2Vydm8ud3JpdGUocG9zKTsgICAgICAgICAgICAgIC8vIOWRveS7pOiIteacuui9rOWIsOaMh+WumuinkuW6pgogICAgICBkZWxheSgxNSk7ICAgICAgICAgICAgICAgICAgICAgICAvLyDnrYnlvoUxNeavq+enkuiuqeiIteacuui9rOWIsOaMh+WumuS9jee9rgogICAgfQp9Cg==
+#include <Arduino.h>
+#include <ESP32Servo.h>
+#include <WiFi.h>
+#include <PubSubClient.h>
+#include <ArduinoJson.h>
+
+#define D3 14 
+#define D4 27 
+#define D5 26 
+#define D6 33 
+#define sw1 32
+#define sw2 39 
+
+Servo myservo;
+int servoPin = 25;
+int door_stat = 0 ; 
+const char *wifi_Name = "YOUR_WIFI_SSID"; 
+const char *wifi_password = "YOUR_WIFI_PASSWORD"; 
+void connect_wifi(){
+  WiFi.mode(WIFI_STA);
+  WiFi.setAutoReconnect(true);
+
+  WiFi.begin(wifi_Name ,wifi_password) ; 
+  while(!WiFi.isConnected())
+  {
+    digitalWrite(D6,!digitalRead(D6));
+    delay(200);
+    Serial.print(".");
+  }
+  digitalWrite(D6,HIGH);
+}
+const char *mqtt_server_address = "mqtt.nlecloud.com"; 
+const int mqtt_server_port = 1883; 
+const char *mqtt_clientID = "YOUR_DEVICE_ID"; 
+const char *mqtt_user_name = "YOUR_CLOUD_USER_ID"; 
+const char *mqtt_user_password = "YOUR_MQTT_PASSWORD"; 
+const char *mqtt_PubTopic = "/sys/YOUR_CLOUD_USER_ID/YOUR_DEVICE_ID/sensor/datas";
+const char *mqtt_SubTopic = "/sys/YOUR_CLOUD_USER_ID/YOUR_DEVICE_ID/sensor/cmdreq";
+WiFiClient Esp32TcpClient ; 
+PubSubClient mqtt(Esp32TcpClient) ;
+JsonDocument doc ; 
+void mqtt_publish_payload()
+{
+ String publish_Payload = "{\"datatype\":1,\"datas\":{\"light\":111,\"door\":0},\"msgid\":123}";
+
+ digitalWrite(D4,OUTPUT);
+ deserializeJson(doc,publish_Payload);
+
+ doc["datas"]["door"] = door_stat ; 
+
+  publish_Payload.clear();
+  serializeJson(doc,publish_Payload); 
+  mqtt.publish(mqtt_PubTopic,publish_Payload.c_str());
+  digitalWrite(D4,LOW);
+}
+void mqtt_recv_callback(char *topic, uint8_t *payload, unsigned int length)
+{
+  deserializeJson(doc,payload); 
+  if(doc["apitag"] == "door")              
+  {
+    if (doc["data"] == 0)                                 
+    {
+      digitalWrite(D3, LOW);     
+      Serial.println("云平台远程控制:关门");
+      // 从0度转到150度
+      for (int pos = 40; pos <= 180; pos += 1) {
+        myservo.write(pos);              // 命令舵机转到指定角度
+        delay(15);                       // 等待15毫秒让舵机转到指定位置
+      }
+      door_stat =0 ; 
+    }
+    else if (doc["data"] == 1)               
+    {
+      digitalWrite(D3, HIGH); 
+      Serial.println("云平台远程控制:开门");
+      for (int pos = 180; pos >= 42; pos -= 1) {
+        myservo.write(pos);              // 命令舵机转到指定角度
+        delay(15);                       // 等待15毫秒让舵机转到指定位置
+      }
+      door_stat =  1 ; 
+    }
+  }
+  Serial.print("222");
+}
+void mqtt_subscribe_topic()
+{
+  mqtt.setCallback(mqtt_recv_callback);
+  if(mqtt.subscribe(mqtt_SubTopic) == true)
+  {
+    Serial.println("订阅主题成功!");
+  }
+  else
+  {
+    Serial.println("订阅主题失败!");
+  }
+
+}
+void mqtt_connect_iot_cloud()
+{
+  mqtt.setServer(mqtt_server_address,mqtt_server_port);
+  if(!mqtt.connected())
+  {
+    Serial.println("正在连接MQTT服务器");
+    if(mqtt.connect(mqtt_clientID,mqtt_user_name,mqtt_user_password) == false)
+    {
+      digitalWrite(D5,LOW);
+      Serial.println("设备连接MQTT服务器失败!");
+      return ; 
+    }
+    else
+    {
+      mqtt_subscribe_topic();
+    }
+    
+
+  }
+  digitalWrite(D5,HIGH);
+  Serial.println("设备连接MQTT服务器成功!");
+}
+void init_io()
+{
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+}
+void setup()
+{
+  init_io();
+  Serial.begin(115200);
+  myservo.attach(servoPin, 500, 2500); // 设置舵机控制脚位，并设置最小与最大脉宽
+  connect_wifi();
+  mqtt_connect_iot_cloud();
+}
+int count = 0 ; 
+int restart_count = 0 ; 
+void loop()
+{
+  if(mqtt.connected())
+  {
+    mqtt.loop();
+    delay(5);
+    count++;
+    if(count == 1000)
+    {
+      mqtt_publish_payload();
+      restart_count++;
+      count = 0 ; 
+    }
+  }
+  else{
+    delay(5000);
+    ESP.restart();
+  }
+  if(restart_count == 720)
+  {
+    restart_count = 0 ; 
+    ESP.restart();
+  }
+}
+void door_open_close()
+{
+    // 从0度转到180度
+    for (int pos = 0; pos <= 180; pos += 1) {
+      myservo.write(pos);              // 命令舵机转到指定角度
+      delay(15);                       // 等待15毫秒让舵机转到指定位置
+    }
+  
+    // 从180度转到0度
+    for (int pos = 180; pos >= 0; pos -= 1) {
+      myservo.write(pos);              // 命令舵机转到指定角度
+      delay(15);                       // 等待15毫秒让舵机转到指定位置
+    }
+}
