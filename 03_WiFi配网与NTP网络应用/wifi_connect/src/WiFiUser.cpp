@@ -1,1 +1,286 @@
-I2luY2x1ZGUgIldpRmlVc2VyLmgiCiAKY29uc3QgYnl0ZSBETlNfUE9SVCA9IDUzOyAgICAgICAgICAgICAgICAgIC8v6K6+572uRE5T56uv5Y+j5Y+3CmNvbnN0IGludCB3ZWJQb3J0ID0gODA7ICAgICAgICAgICAgICAgICAgICAvL+iuvue9rldlYuerr+WPo+WPtwogCmNvbnN0IGNoYXIqIEFQX1NTSUQgID0gIllPVVJfQVBfU1NJRCI7ICAgICAgICAvL+iuvue9rkFQ54Ot54K55ZCN56ewCi8vY29uc3QgY2hhciogQVBfUEFTUyAgPSAiIjsgICAgICAgICAgICAgICAvL+i/memHjOS4jeiuvue9ruiuvue9rkFQ54Ot54K55a+G56CBCiAKY29uc3QgY2hhciogSE9TVF9OQU1FID0gIk1ZX0VTUDMyIjsgICAgICAgIC8v6K6+572u6K6+5aSH5ZCNClN0cmluZyBzY2FuTmV0d29ya3NJRCA9ICIiOyAgICAgICAgICAgICAgICAvL+eUqOS6juWCqOWtmOaJq+aPj+WIsOeahFdpRmkgSUQKIApJUEFkZHJlc3MgYXBJUCgxOTIsIDE2OCwgNCwgMSk7ICAgICAgICAgICAgLy/orr7nva5BUOeahElQ5Zyw5Z2ACiAKU3RyaW5nIHdpZmlfc3NpZCA9ICIiOyAgICAgICAgICAgICAgICAgICAgIC8v5pqC5pe25a2Y5YKod2lmaei0puWPt+WvhueggQpTdHJpbmcgd2lmaV9wYXNzID0gIiI7ICAgICAgICAgICAgICAgICAgICAgLy/mmoLml7blrZjlgqh3aWZp6LSm5Y+35a+G56CBCiAKY29uc3QgaW50IExFRCA9IDE0OyAgICAgICAgICAgICAgICAgICAgICAgICAvL+iuvue9rkxFROW8leiEmgogCkROU1NlcnZlciBkbnNTZXJ2ZXI7ICAgICAgICAgICAgICAgICAgICAgICAvL+WIm+W7umRuc1NlcnZlcuWunuS+iwpXZWJTZXJ2ZXIgc2VydmVyKHdlYlBvcnQpOyAgICAgICAgICAgICAgICAgLy/lvIDlkK93ZWLmnI3liqEsIOWIm+W7ulRDUCBTRVJWRVIs5Y+C5pWwOiDnq6/lj6Plj7cs5pyA5aSn6L+e5o6l5pWwCiAKI2RlZmluZSBST09UX0hUTUwgICI8IURPQ1RZUEUgaHRtbD48aHRtbD48aGVhZD48dGl0bGU+V0lGSTwvdGl0bGU+PG1ldGEgbmFtZT1cInZpZXdwb3J0XCIgY29udGVudD1cIndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xXCI+PC9oZWFkPjxzdHlsZSB0eXBlPVwidGV4dC9jc3NcIj4uaW5wdXR7ZGlzcGxheTogYmxvY2s7IG1hcmdpbi10b3A6IDEwcHg7fS5pbnB1dCBzcGFue3dpZHRoOiAxMDBweDsgZmxvYXQ6IGxlZnQ7IGZsb2F0OiBsZWZ0OyBoZWlnaHQ6IDM2cHg7IGxpbmUtaGVpZ2h0OiAzNnB4O30uaW5wdXQgaW5wdXR7aGVpZ2h0OiAzMHB4O3dpZHRoOiAyMDBweDt9LmJ0bnt3aWR0aDogMTIwcHg7IGhlaWdodDogMzVweDsgYmFja2dyb3VuZC1jb2xvcjogIzAwMDAwMDsgYm9yZGVyOjBweDsgY29sb3I6I2ZmZmZmZjsgbWFyZ2luLXRvcDoxNXB4OyBtYXJnaW4tbGVmdDoxMDBweDt9PC9zdHlsZT48Ym9keT48Zm9ybSBtZXRob2Q9XCJQT1NUXCIgYWN0aW9uPVwiY29uZmlnd2lmaVwiPjxsYWJlbCBjbGFzcz1cImlucHV0XCI+PHNwYW4+V2lGaSBTU0lEPC9zcGFuPjxpbnB1dCB0eXBlPVwidGV4dFwiIG5hbWU9XCJzc2lkXCIgdmFsdWU9XCJcIj48L2xhYmVsPjxsYWJlbCBjbGFzcz1cImlucHV0XCI+PHNwYW4+V2lGaSBQQVNTPC9zcGFuPiA8aW5wdXQgdHlwZT1cInRleHRcIiAgbmFtZT1cInBhc3NcIj48L2xhYmVsPjxpbnB1dCBjbGFzcz1cImJ0blwiIHR5cGU9XCJzdWJtaXRcIiBuYW1lPVwic3VibWl0XCIgdmFsdWU9XCJTdWJtaWVcIj4gPHA+PHNwYW4+IE5lYXJieSB3aWZpOjwvUD48L2Zvcm0+IgogCi8qCiAqIOWkhOeQhue9keermeagueebruW9leeahOiuv+mXruivt+axggogKi8Kdm9pZCBoYW5kbGVSb290KCkgCnsKICBpZiAoc2VydmVyLmhhc0FyZygic2VsZWN0U1NJRCIpKSB7CiAgICBzZXJ2ZXIuc2VuZCgyMDAsICJ0ZXh0L2h0bWwiLCBST09UX0hUTUwgKyBzY2FuTmV0d29ya3NJRCArICI8L2JvZHk+PC9odG1sPiIpOyAgIC8vc2Nhbk5ldFdwcmtzSUTmmK/miavmj4/liLDnmoR3aWZpCiAgfSBlbHNlIHsKICAgIHNlcnZlci5zZW5kKDIwMCwgInRleHQvaHRtbCIsIFJPT1RfSFRNTCArIHNjYW5OZXR3b3Jrc0lEICsgIjwvYm9keT48L2h0bWw+Iik7ICAgCiAgfQp9CiAKLyoKICog5o+Q5Lqk5pWw5o2u5ZCO55qE5o+Q56S66aG16Z2iCiAqLwp2b2lkIGhhbmRsZUNvbmZpZ1dpZmkoKSAgICAgICAgICAgICAgIC8v6L+U5ZueaHR0cOeKtuaAgQp7CiAgaWYgKHNlcnZlci5oYXNBcmcoInNzaWQiKSkgICAgICAgICAgLy/liKTmlq3mmK/lkKbmnInotKblj7flj4LmlbAKICB7CiAgICBTZXJpYWwucHJpbnQoImdvdCBzc2lkOiIpOwogICAgd2lmaV9zc2lkID0gc2VydmVyLmFyZygic3NpZCIpOyAgIC8v6I635Y+WaHRtbOihqOWNlei+k+WFpeahhm5hbWXlkI3kuLoic3NpZCLnmoTlhoXlrrkKIAogICAgU2VyaWFsLnByaW50bG4od2lmaV9zc2lkKTsKICB9IAogIGVsc2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5rKh5pyJ5Y+C5pWwCiAgeyAKICAgIFNlcmlhbC5wcmludGxuKCJlcnJvciwgbm90IGZvdW5kIHNzaWQiKTsKICAgIHNlcnZlci5zZW5kKDIwMCwgInRleHQvaHRtbCIsICI8bWV0YSBjaGFyc2V0PSdVVEYtOCc+ZXJyb3IsIG5vdCBmb3VuZCBzc2lkIik7IC8v6L+U5Zue6ZSZ6K+v6aG16Z2iCiAgICByZXR1cm47CiAgfQogIC8v5a+G56CB5LiO6LSm5Y+35ZCM55CGCiAgaWYgKHNlcnZlci5oYXNBcmcoInBhc3MiKSkgCiAgewogICAgU2VyaWFsLnByaW50KCJnb3QgcGFzc3dvcmQ6Iik7CiAgICB3aWZpX3Bhc3MgPSBzZXJ2ZXIuYXJnKCJwYXNzIik7ICAvL+iOt+WPlmh0bWzooajljZXovpPlhaXmoYZuYW1l5ZCN5Li6InB3ZCLnmoTlhoXlrrkKICAgIFNlcmlhbC5wcmludGxuKHdpZmlfcGFzcyk7CiAgfSAKICBlbHNlIAogIHsKICAgIFNlcmlhbC5wcmludGxuKCJlcnJvciwgbm90IGZvdW5kIHBhc3N3b3JkIik7CiAgICBzZXJ2ZXIuc2VuZCgyMDAsICJ0ZXh0L2h0bWwiLCAiPG1ldGEgY2hhcnNldD0nVVRGLTgnPmVycm9yLCBub3QgZm91bmQgcGFzc3dvcmQiKTsKICAgIHJldHVybjsKICB9CiAgc2VydmVyLnNlbmQoMjAwLCAidGV4dC9odG1sIiwgIjxtZXRhIGNoYXJzZXQ9J1VURi04Jz5TU0lE77yaIiArIHdpZmlfc3NpZCArICI8YnIgLz5wYXNzd29yZDoiICsgd2lmaV9wYXNzICsgIjxiciAvPuW3suWPluW+l1dpRmnkv6Hmga8s5q2j5Zyo5bCd6K+V6L+e5o6lLOivt+aJi+WKqOWFs+mXreatpOmhtemdouOAgiIpOyAvL+i/lOWbnuS/neWtmOaIkOWKn+mhtemdogogIGRlbGF5KDIwMDApOwogIFdpRmkuc29mdEFQZGlzY29ubmVjdCh0cnVlKTsgICAgIC8v5Y+C5pWw6K6+572u5Li6dHJ1Ze+8jOiuvuWkh+WwhuebtOaOpeWFs+mXreaOpeWFpeeCueaooeW8j++8jOWNs+WFs+mXreiuvuWkh+aJgOW7uueri+eahFdpRmnnvZHnu5zjgIIKICBzZXJ2ZXIuY2xvc2UoKTsgICAgICAgICAgICAgICAgICAvL+WFs+mXrXdlYuacjeWKoQogIFdpRmkuc29mdEFQZGlzY29ubmVjdCgpOyAgICAgICAgIC8v5Zyo5LiN6L6T5YWl5Y+C5pWw55qE5oOF5Ya15LiL6LCD55So6K+l5Ye95pWwLOWwhuWFs+mXreaOpeWFpeeCueaooeW8jyzlubblsIblvZPliY3phY3nva7nmoRBUOeDreeCuee9kee7nOWQjeWSjOWvhueggeiuvue9ruS4uuepuuWAvC4KICBTZXJpYWwucHJpbnRsbigiV2lGaSBDb25uZWN0IFNTSUQ6IiArIHdpZmlfc3NpZCArICIgIFBBU1M6IiArIHdpZmlfcGFzcyk7CiAKICBpZiAoV2lGaS5zdGF0dXMoKSAhPSBXTF9DT05ORUNURUQpICAgIC8vd2lmaeayoeaciei/nuaOpeaIkOWKnwogIHsKICAgIFNlcmlhbC5wcmludGxuKCLlvIDlp4vosIPnlKjov57mjqXlh73mlbBjb25uZWN0VG9XaUZpKCkuLiIpOwogICAgY29ubmVjdFRvV2lGaShjb25uZWN0VGltZU91dF9zKTsKICB9IAogIGVsc2UgewogICAgU2VyaWFsLnByaW50bG4oIuaPkOS6pOeahOmFjee9ruS/oeaBr+iHquWKqOi/nuaOpeaIkOWKny4uIik7CiAgfQp9CiAKLyoKICog5aSE55CGNDA05oOF5Ya155qE5Ye95pWwJ2hhbmRsZU5vdEZvdW5kJwogKi8Kdm9pZCBoYW5kbGVOb3RGb3VuZCgpICAgICAgICAgICAvLyDlvZPmtY/op4jlmajor7fmsYLnmoTnvZHnu5zotYTmupDml6Dms5XlnKjmnI3liqHlmajmib7liLDml7bpgJrov4fmraToh6rlrprkuYnlh73mlbDlpITnkIYKeyAgICAgICAgICAgCiAgaGFuZGxlUm9vdCgpOyAgICAgICAgICAgICAgICAgLy/orr/pl67kuI3lrZjlnKjnm67lvZXliJnov5Tlm57phY3nva7pobXpnaIKICAvLyAgIHNlcnZlci5zZW5kKDQwNCwgInRleHQvcGxhaW4iLCAiNDA0OiBOb3QgZm91bmQiKTsKfQogCi8qCiAqIOi/m+WFpUFQ5qih5byPCiAqLwp2b2lkIGluaXRTb2Z0QVAoKSB7CiAgV2lGaS5tb2RlKFdJRklfQVApOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvL+mFjee9ruS4ukFQ5qih5byPCiAgV2lGaS5zb2Z0QVBDb25maWcoYXBJUCwgYXBJUCwgSVBBZGRyZXNzKDI1NSwgMjU1LCAyNTUsIDApKTsgICAvL+iuvue9rkFQ54Ot54K5SVDlkozlrZDnvZHmjqnnoIEKICBpZiAoV2lGaS5zb2Z0QVAoQVBfU1NJRCkpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5byA5ZCvQVDng63ngrks5aaC6ZyA6KaB5a+G56CB5YiZ5re75Yqg56ys5LqM5Liq5Y+C5pWwCiAgeyAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgLy/miZPljbDnm7jlhbPkv6Hmga8KICAgIFNlcmlhbC5wcmludGxuKCJFU1AtMzJTIFNvZnRBUCBpcyByaWdodC4iKTsKICAgIFNlcmlhbC5wcmludCgiU29mdC1BUCBJUCBhZGRyZXNzID0gIik7CiAgICBTZXJpYWwucHJpbnRsbihXaUZpLnNvZnRBUElQKCkpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5o6l5YWl54K5aXAKICAgIFNlcmlhbC5wcmludGxuKFN0cmluZygiTUFDIGFkZHJlc3MgPSAiKSAgKyBXaUZpLnNvZnRBUG1hY0FkZHJlc3MoKS5jX3N0cigpKTsgICAgLy/mjqXlhaXngrltYWMKICB9IAogIGVsc2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5byA5ZCvQVDng63ngrnlpLHotKUKICB7IAogICAgU2VyaWFsLnByaW50bG4oIldpRmlBUCBGYWlsZWQiKTsKICAgIGRlbGF5KDEwMDApOwogICAgU2VyaWFsLnByaW50bG4oInJlc3RhcnQgbm93Li4uIik7CiAgICBFU1AucmVzdGFydCgpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy/ph43lkK/lpI3kvY1lc3AzMgogIH0KfQogCi8qCiAqIOW8gOWQr0ROU+acjeWKoeWZqAogKi8Kdm9pZCBpbml0RE5TKCkgCnsKICBpZiAoZG5zU2VydmVyLnN0YXJ0KEROU19QT1JULCAiKiIsIGFwSVApKSAgIC8v5Yik5pat5bCG5omA5pyJ5Zyw5Z2A5pig5bCE5YiwZXNwMzLnmoRpcOS4iuaYr+WQpuaIkOWKnwogIHsKICAgIFNlcmlhbC5wcmludGxuKCJzdGFydCBkbnNzZXJ2ZXIgc3VjY2Vzcy4iKTsKICB9IGVsc2UgewogICAgU2VyaWFsLnByaW50bG4oInN0YXJ0IGRuc3NlcnZlciBmYWlsZWQuIik7CiAgfQp9CiAKLyoKICog5Yid5aeL5YyWV2ViU2VydmVyCiAqLwp2b2lkIGluaXRXZWJTZXJ2ZXIoKSAKewogIGlmIChNRE5TLmJlZ2luKCJlc3AzMiIpKSAgICAgIC8v57uZ6K6+5aSH6K6+5a6a5Z+f5ZCNZXNwMzIs5a6M5pW055qE5Z+f5ZCN5pivZXNwMzIubG9jYWwKICB7CiAgICBTZXJpYWwucHJpbnRsbigiTUROUyByZXNwb25kZXIgc3RhcnRlZCIpOwogIH0KICAvL+W/hemhu+a3u+WKoOesrOS6jOS4quWPguaVsEhUVFBfR0VU77yM5Lul5LiL6Z2i6L+Z56eN5qC85byP5Y675YaZ77yM5ZCm5YiZ5peg5rOV5by65Yi26Zeo5oi3CiAgc2VydmVyLm9uKCIvIiwgSFRUUF9HRVQsIGhhbmRsZVJvb3QpOyAgICAgICAgICAgICAgICAgICAgICAvLyAg5b2T5rWP6KeI5Zmo6K+35rGC5pyN5Yqh5Zmo5qC555uu5b2VKOe9keermemmlumhtSnml7bosIPnlKjoh6rlrprkuYnlh73mlbBoYW5kbGVSb2905aSE55CG77yM6K6+572u5Li76aG15Zue6LCD5Ye95pWw77yM5b+F6aG75re75Yqg56ys5LqM5Liq5Y+C5pWwSFRUUF9HRVTvvIzlkKbliJnml6Dms5XlvLrliLbpl6jmiLcKICBzZXJ2ZXIub24oIi9jb25maWd3aWZpIiwgSFRUUF9QT1NULCBoYW5kbGVDb25maWdXaWZpKTsgICAgIC8vICDlvZPmtY/op4jlmajor7fmsYLmnI3liqHlmagvY29uZmlnd2lmaSjooajljZXlrZfmrrUp55uu5b2V5pe26LCD55So6Ieq5a6a5LmJ5Ye95pWwaGFuZGxlQ29uZmlnV2lmaeWkhOeQhgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICBzZXJ2ZXIub25Ob3RGb3VuZChoYW5kbGVOb3RGb3VuZCk7ICAgICAgICAgICAgICAgICAgICAgICAgIC8v5b2T5rWP6KeI5Zmo6K+35rGC55qE572R57uc6LWE5rqQ5peg5rOV5Zyo5pyN5Yqh5Zmo5om+5Yiw5pe26LCD55So6Ieq5a6a5LmJ5Ye95pWwaGFuZGxlTm90Rm91bmTlpITnkIYKIAogIHNlcnZlci5iZWdpbigpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvL+WQr+WKqFRDUCBTRVJWRVIKIAogIFNlcmlhbC5wcmludGxuKCJXZWJTZXJ2ZXIgc3RhcnRlZCEiKTsKfQogCi8qCiAqIOaJq+aPj+mZhOi/keeahFdpRmnvvIzkuLrkuobmmL7npLrlnKjphY3nvZHnlYzpnaIKICovCmJvb2wgc2NhbldpRmkoKSB7CiAgU2VyaWFsLnByaW50bG4oInNjYW4gc3RhcnQiKTsKICBTZXJpYWwucHJpbnRsbigiLS0tLS0tLS0tPiIpOwogIC8vIOaJq+aPj+mZhOi/kVdpRmkKICBpbnQgbiA9IFdpRmkuc2Nhbk5ldHdvcmtzKCk7CiAgU2VyaWFsLnByaW50bG4oInNjYW4gZG9uZSIpOwogIGlmIChuID09IDApIHsKICAgIFNlcmlhbC5wcmludGxuKCJubyBuZXR3b3JrcyBmb3VuZCIpOwogICAgc2Nhbk5ldHdvcmtzSUQgPSAibm8gbmV0d29ya3MgZm91bmQiOwogICAgcmV0dXJuIGZhbHNlOwogIH0gZWxzZSB7CiAgICBTZXJpYWwucHJpbnQobik7CiAgICBTZXJpYWwucHJpbnRsbigiIG5ldHdvcmtzIGZvdW5kIik7CiAgICBmb3IgKGludCBpID0gMDsgaSA8IG47ICsraSkgewogICAgICAvLyBQcmludCBTU0lEIGFuZCBSU1NJIGZvciBlYWNoIG5ldHdvcmsgZm91bmQKICAgICAgU2VyaWFsLnByaW50KGkgKyAxKTsKICAgICAgU2VyaWFsLnByaW50KCI6ICIpOwogICAgICBTZXJpYWwucHJpbnQoV2lGaS5TU0lEKGkpKTsKICAgICAgU2VyaWFsLnByaW50KCIgKCIpOwogICAgICBTZXJpYWwucHJpbnQoV2lGaS5SU1NJKGkpKTsKICAgICAgU2VyaWFsLnByaW50KCIpIik7CiAgICAgIFNlcmlhbC5wcmludGxuKChXaUZpLmVuY3J5cHRpb25UeXBlKGkpID09IFdJRklfQVVUSF9PUEVOKSA/ICIgIiA6ICIqIik7CiAgICAgIHNjYW5OZXR3b3Jrc0lEICs9ICI8UD4iICsgV2lGaS5TU0lEKGkpICsgIjwvUD4iOwogICAgICBkZWxheSgxMCk7CiAgICB9CiAgICBzY2FuTmV0d29ya3NJRCArPSAiPFA+IiArIFN0cmluZygi5oiR5rWL6K+V5LiA5LiL77yM5Zi75Zi7IikgKyAiPC9QPiI7CiAgICByZXR1cm4gdHJ1ZTsKICB9Cn0KIAovKgogKiDov57mjqVXaUZpCiAqLwp2b2lkIGNvbm5lY3RUb1dpRmkoaW50IHRpbWVPdXRfcykgewogIFdpRmkuaG9zdG5hbWUoSE9TVF9OQU1FKTsgICAgICAgICAgICAgLy/orr7nva7orr7lpIflkI0KICBTZXJpYWwucHJpbnRsbigi6L+b5YWlY29ubmVjdFRvV2lGaSgp5Ye95pWwIik7CiAgV2lGaS5tb2RlKFdJRklfU1RBKTsgICAgICAgICAgICAgICAgICAgICAgICAvL+iuvue9ruS4ulNUQeaooeW8j+W5tui/nuaOpVdJRkkKICBXaUZpLnNldEF1dG9Db25uZWN0KHRydWUpOyAgICAgICAgICAgICAgICAgIC8v6K6+572u6Ieq5Yqo6L+e5o6lICAgIAogIAogIGlmICh3aWZpX3NzaWQgIT0gIiIpICAgICAgICAgICAgICAgICAgICAgICAgLy93aWZpX3NzaWTkuI3kuLrnqbrvvIzmhI/lkbPnnYDku47nvZHpobXor7vlj5bliLB3aWZpCiAgewogICAgU2VyaWFsLnByaW50bG4oIueUqHdlYumFjee9ruS/oeaBr+i/nuaOpS4iKTsKICAgIFdpRmkuYmVnaW4od2lmaV9zc2lkLmNfc3RyKCksIHdpZmlfcGFzcy5jX3N0cigpKTsgLy9jX3N0cigpLOiOt+WPluivpeWtl+espuS4sueahOaMh+mSiAogICAgd2lmaV9zc2lkID0gIiI7CiAgICB3aWZpX3Bhc3MgPSAiIjsKICB9IAogIGVsc2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy/mnKrku47nvZHpobXor7vlj5bliLB3aWZpCiAgewogICAgU2VyaWFsLnByaW50bG4oIueUqG52c+S/neWtmOeahOS/oeaBr+i/nuaOpS4iKTsKICAgIC8vV2lGaS5iZWdpbigpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy9iZWdpbigp5LiN5Lyg5YWl5Y+C5pWw77yM6buY6K6k6L+e5o6l5LiK5LiA5qyh6L+e5o6l5oiQ5Yqf55qEd2lmaQogIH0KIAogIGludCBDb25uZWN0X3RpbWUgPSAwOyAgICAgICAgICAgICAgICAgICAgICAgLy/nlKjkuo7ov57mjqXorqHml7bvvIzlpoLmnpzplb/ml7bpl7Tov57mjqXkuI3miJDlip/vvIzlpI3kvY3orr7lpIcKICB3aGlsZSAoV2lGaS5zdGF0dXMoKSAhPSBXTF9DT05ORUNURUQpICAgICAgIC8v562J5b6FV0lGSei/nuaOpeaIkOWKnwogIHsgIAogICAgU2VyaWFsLnByaW50KCIuIik7ICAgICAgICAgICAgICAgICAgICAgICAgLy/kuIDlhbHmiZPljbAzMOS4queCueeCuQogICAgZGlnaXRhbFdyaXRlKExFRCwgIWRpZ2l0YWxSZWFkKExFRCkpOyAgICAgCiAgICBkZWxheSg1MDApOwogICAgQ29ubmVjdF90aW1lICsrOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgIGlmIChDb25uZWN0X3RpbWUgPiAyICogdGltZU91dF9zKSAgICAgICAgIC8v6ZW/5pe26Ze06L+e5o6l5LiN5LiK77yM6YeN5paw6L+b5YWl6YWN572R6aG16Z2iCiAgICB7IAogICAgICBkaWdpdGFsV3JpdGUoTEVELCBMT1cpOwogICAgICBTZXJpYWwucHJpbnRsbigiIik7ICAgICAgICAgICAgICAgICAgICAgLy/kuLvopoHnm67nmoTmmK/kuLrkuobmjaLooYznrKYKICAgICAgU2VyaWFsLnByaW50bG4oIldJRkkgYXV0b2Nvbm5lY3QgZmFpbCwgc3RhcnQgQVAgZm9yIHdlYmNvbmZpZyBub3cuLi4iKTsKICAgICAgd2lmaUNvbmZpZygpOyAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5byA5aeL6YWN572R5Yqf6IO9CiAgICAgIHJldHVybjsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvL+i3s+WHuiDpmLLmraLml6DpmZDliJ3lp4vljJYKICAgIH0KICB9CiAgCiAgaWYgKFdpRmkuc3RhdHVzKCkgPT0gV0xfQ09OTkVDVEVEKSAgICAgICAgICAvL+WmguaenOi/nuaOpeaIkOWKnwogIHsKICAgIFNlcmlhbC5wcmludGxuKCJXSUZJIGNvbm5lY3QgU3VjY2VzcyIpOwogICAgU2VyaWFsLnByaW50ZigiU1NJRDolcyIsIFdpRmkuU1NJRCgpLmNfc3RyKCkpOwogICAgU2VyaWFsLnByaW50ZigiLCBQU1c6JXNcclxuIiwgV2lGaS5wc2soKS5jX3N0cigpKTsKICAgIFNlcmlhbC5wcmludCgiTG9jYWxJUDoiKTsKICAgIFNlcmlhbC5wcmludChXaUZpLmxvY2FsSVAoKSk7CiAgICBTZXJpYWwucHJpbnQoIiAsR2F0ZUlQOiIpOwogICAgU2VyaWFsLnByaW50bG4oV2lGaS5nYXRld2F5SVAoKSk7CiAgICBTZXJpYWwucHJpbnQoIldJRkkgc3RhdHVzIGlzOiIpOwogICAgU2VyaWFsLnByaW50KFdpRmkuc3RhdHVzKCkpOwogICAgc2VydmVyLnN0b3AoKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy/lgZzmraLlvIDlj5Hmnb/miYDlu7rnq4vnmoTnvZHnu5zmnI3liqHlmajjgIIKICB9Cn0KIAovKgogKiDphY3nva7phY3nvZHlip/og70KICovCnZvaWQgd2lmaUNvbmZpZygpIAp7CiAgaW5pdFNvZnRBUCgpOyAgIAogIGluaXRETlMoKTsgICAgICAgIAogIGluaXRXZWJTZXJ2ZXIoKTsgIAogIHNjYW5XaUZpKCk7ICAgICAgIAp9CiAKIAovKgogKiDliKDpmaTkv53lrZjnmoR3aWZp5L+h5oGv77yM6L+Z6YeM55qE5Yig6Zmk5piv5Yig6Zmk5a2Y5YKo5ZyoZmxhc2jnmoTkv6Hmga/jgILliKDpmaTlkI53aWZp6K+75LiN5Yiw5LiK5qyh6L+e5o6l55qE6K6w5b2V77yM6ZyA6YeN5paw6YWN572RCiAqLwp2b2lkIHJlc3RvcmVXaUZpKCkgewogIGRlbGF5KDUwMCk7CiAgZXNwX3dpZmlfcmVzdG9yZSgpOyAgLy/liKDpmaTkv53lrZjnmoR3aWZp5L+h5oGvCiAgU2VyaWFsLnByaW50bG4oIui/nuaOpeS/oeaBr+W3sua4heepuizlh4blpIfph43lkK/orr7lpIcuLiIpOwp9CiAKLyoKICog5qOA5p+ld2lmaeaYr+WQpuW3sue7j+i/nuaOpQogKi8Kdm9pZCBjaGVja0Nvbm5lY3QoYm9vbCByZUNvbm5lY3QpIAp7CiAgaWYgKFdpRmkuc3RhdHVzKCkgIT0gV0xfQ09OTkVDVEVEKSAgICAgICAgICAgLy93aWZp6L+e5o6l5aSx6LSlCiAgewogICAgaWYgKGRpZ2l0YWxSZWFkKExFRCkgIT0gTE9XKSAKICAgICAgZGlnaXRhbFdyaXRlKExFRCwgTE9XKTsKICAgIGlmIChyZUNvbm5lY3QgPT0gdHJ1ZSAmJiBXaUZpLmdldE1vZGUoKSAhPSBXSUZJX0FQICYmIFdpRmkuZ2V0TW9kZSgpICE9IFdJRklfQVBfU1RBICkgCiAgICB7CiAgICAgIFNlcmlhbC5wcmludGxuKCJXSUZJ5pyq6L+e5o6lLiIpOwogICAgICBTZXJpYWwucHJpbnRsbigiV2lGaSBNb2RlOiIpOwogICAgICBTZXJpYWwucHJpbnRsbihXaUZpLmdldE1vZGUoKSk7CiAgICAgIFNlcmlhbC5wcmludGxuKCLmraPlnKjov57mjqVXaUZpLi4uIik7CiAgICAgIGNvbm5lY3RUb1dpRmkoY29ubmVjdFRpbWVPdXRfcyk7ICAgICAgICAgIC8v6L+e5o6ld2lmaeWHveaVsCAKICAgIH0KICB9IAogIGVsc2UgaWYgKGRpZ2l0YWxSZWFkKExFRCkgIT0gSElHSCkgIAogICAgZGlnaXRhbFdyaXRlKExFRCwgSElHSCk7ICAgICAgICAgICAgICAgICAgICAvL3dpZmnov57mjqXmiJDlip8KfQoKIAp2b2lkIGNoZWNrRE5TX0hUVFAoKQp7CiAgZG5zU2VydmVyLnByb2Nlc3NOZXh0UmVxdWVzdCgpOyAgIC8v5qOA5p+l5a6i5oi356uvRE5T6K+35rGCCiAgc2VydmVyLmhhbmRsZUNsaWVudCgpOyAgICAgICAgICAgIC8v5qOA5p+l5a6i5oi356uvKOa1j+iniOWZqClodHRw6K+35rGCCn0KIA==
+#include "WiFiUser.h"
+ 
+const byte DNS_PORT = 53;                  //设置DNS端口号
+const int webPort = 80;                    //设置Web端口号
+ 
+const char* AP_SSID  = "YOUR_AP_SSID";        //设置AP热点名称
+//const char* AP_PASS  = "";               //这里不设置设置AP热点密码
+ 
+const char* HOST_NAME = "MY_ESP32";        //设置设备名
+String scanNetworksID = "";                //用于储存扫描到的WiFi ID
+ 
+IPAddress apIP(192, 168, 4, 1);            //设置AP的IP地址
+ 
+String wifi_ssid = "";                     //暂时存储wifi账号密码
+String wifi_pass = "";                     //暂时存储wifi账号密码
+ 
+const int LED = 14;                         //设置LED引脚
+ 
+DNSServer dnsServer;                       //创建dnsServer实例
+WebServer server(webPort);                 //开启web服务, 创建TCP SERVER,参数: 端口号,最大连接数
+ 
+#define ROOT_HTML  "<!DOCTYPE html><html><head><title>WIFI</title><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"></head><style type=\"text/css\">.input{display: block; margin-top: 10px;}.input span{width: 100px; float: left; float: left; height: 36px; line-height: 36px;}.input input{height: 30px;width: 200px;}.btn{width: 120px; height: 35px; background-color: #000000; border:0px; color:#ffffff; margin-top:15px; margin-left:100px;}</style><body><form method=\"POST\" action=\"configwifi\"><label class=\"input\"><span>WiFi SSID</span><input type=\"text\" name=\"ssid\" value=\"\"></label><label class=\"input\"><span>WiFi PASS</span> <input type=\"text\"  name=\"pass\"></label><input class=\"btn\" type=\"submit\" name=\"submit\" value=\"Submie\"> <p><span> Nearby wifi:</P></form>"
+ 
+/*
+ * 处理网站根目录的访问请求
+ */
+void handleRoot() 
+{
+  if (server.hasArg("selectSSID")) {
+    server.send(200, "text/html", ROOT_HTML + scanNetworksID + "</body></html>");   //scanNetWprksID是扫描到的wifi
+  } else {
+    server.send(200, "text/html", ROOT_HTML + scanNetworksID + "</body></html>");   
+  }
+}
+ 
+/*
+ * 提交数据后的提示页面
+ */
+void handleConfigWifi()               //返回http状态
+{
+  if (server.hasArg("ssid"))          //判断是否有账号参数
+  {
+    Serial.print("got ssid:");
+    wifi_ssid = server.arg("ssid");   //获取html表单输入框name名为"ssid"的内容
+ 
+    Serial.println(wifi_ssid);
+  } 
+  else                                //没有参数
+  { 
+    Serial.println("error, not found ssid");
+    server.send(200, "text/html", "<meta charset='UTF-8'>error, not found ssid"); //返回错误页面
+    return;
+  }
+  //密码与账号同理
+  if (server.hasArg("pass")) 
+  {
+    Serial.print("got password:");
+    wifi_pass = server.arg("pass");  //获取html表单输入框name名为"pwd"的内容
+    Serial.println(wifi_pass);
+  } 
+  else 
+  {
+    Serial.println("error, not found password");
+    server.send(200, "text/html", "<meta charset='UTF-8'>error, not found password");
+    return;
+  }
+  server.send(200, "text/html", "<meta charset='UTF-8'>SSID：" + wifi_ssid + "<br />password:" + wifi_pass + "<br />已取得WiFi信息,正在尝试连接,请手动关闭此页面。"); //返回保存成功页面
+  delay(2000);
+  WiFi.softAPdisconnect(true);     //参数设置为true，设备将直接关闭接入点模式，即关闭设备所建立的WiFi网络。
+  server.close();                  //关闭web服务
+  WiFi.softAPdisconnect();         //在不输入参数的情况下调用该函数,将关闭接入点模式,并将当前配置的AP热点网络名和密码设置为空值.
+  Serial.println("WiFi Connect SSID:" + wifi_ssid + "  PASS:" + wifi_pass);
+ 
+  if (WiFi.status() != WL_CONNECTED)    //wifi没有连接成功
+  {
+    Serial.println("开始调用连接函数connectToWiFi()..");
+    connectToWiFi(connectTimeOut_s);
+  } 
+  else {
+    Serial.println("提交的配置信息自动连接成功..");
+  }
+}
+ 
+/*
+ * 处理404情况的函数'handleNotFound'
+ */
+void handleNotFound()           // 当浏览器请求的网络资源无法在服务器找到时通过此自定义函数处理
+{           
+  handleRoot();                 //访问不存在目录则返回配置页面
+  //   server.send(404, "text/plain", "404: Not found");
+}
+ 
+/*
+ * 进入AP模式
+ */
+void initSoftAP() {
+  WiFi.mode(WIFI_AP);                                           //配置为AP模式
+  WiFi.softAPConfig(apIP, apIP, IPAddress(255, 255, 255, 0));   //设置AP热点IP和子网掩码
+  if (WiFi.softAP(AP_SSID))                                     //开启AP热点,如需要密码则添加第二个参数
+  {                           
+    //打印相关信息
+    Serial.println("ESP-32S SoftAP is right.");
+    Serial.print("Soft-AP IP address = ");
+    Serial.println(WiFi.softAPIP());                                                //接入点ip
+    Serial.println(String("MAC address = ")  + WiFi.softAPmacAddress().c_str());    //接入点mac
+  } 
+  else                                                  //开启AP热点失败
+  { 
+    Serial.println("WiFiAP Failed");
+    delay(1000);
+    Serial.println("restart now...");
+    ESP.restart();                                      //重启复位esp32
+  }
+}
+ 
+/*
+ * 开启DNS服务器
+ */
+void initDNS() 
+{
+  if (dnsServer.start(DNS_PORT, "*", apIP))   //判断将所有地址映射到esp32的ip上是否成功
+  {
+    Serial.println("start dnsserver success.");
+  } else {
+    Serial.println("start dnsserver failed.");
+  }
+}
+ 
+/*
+ * 初始化WebServer
+ */
+void initWebServer() 
+{
+  if (MDNS.begin("esp32"))      //给设备设定域名esp32,完整的域名是esp32.local
+  {
+    Serial.println("MDNS responder started");
+  }
+  //必须添加第二个参数HTTP_GET，以下面这种格式去写，否则无法强制门户
+  server.on("/", HTTP_GET, handleRoot);                      //  当浏览器请求服务器根目录(网站首页)时调用自定义函数handleRoot处理，设置主页回调函数，必须添加第二个参数HTTP_GET，否则无法强制门户
+  server.on("/configwifi", HTTP_POST, handleConfigWifi);     //  当浏览器请求服务器/configwifi(表单字段)目录时调用自定义函数handleConfigWifi处理
+                                                            
+  server.onNotFound(handleNotFound);                         //当浏览器请求的网络资源无法在服务器找到时调用自定义函数handleNotFound处理
+ 
+  server.begin();                                           //启动TCP SERVER
+ 
+  Serial.println("WebServer started!");
+}
+ 
+/*
+ * 扫描附近的WiFi，为了显示在配网界面
+ */
+bool scanWiFi() {
+  Serial.println("scan start");
+  Serial.println("--------->");
+  // 扫描附近WiFi
+  int n = WiFi.scanNetworks();
+  Serial.println("scan done");
+  if (n == 0) {
+    Serial.println("no networks found");
+    scanNetworksID = "no networks found";
+    return false;
+  } else {
+    Serial.print(n);
+    Serial.println(" networks found");
+    for (int i = 0; i < n; ++i) {
+      // Print SSID and RSSI for each network found
+      Serial.print(i + 1);
+      Serial.print(": ");
+      Serial.print(WiFi.SSID(i));
+      Serial.print(" (");
+      Serial.print(WiFi.RSSI(i));
+      Serial.print(")");
+      Serial.println((WiFi.encryptionType(i) == WIFI_AUTH_OPEN) ? " " : "*");
+      scanNetworksID += "<P>" + WiFi.SSID(i) + "</P>";
+      delay(10);
+    }
+    scanNetworksID += "<P>" + String("我测试一下，嘻嘻") + "</P>";
+    return true;
+  }
+}
+ 
+/*
+ * 连接WiFi
+ */
+void connectToWiFi(int timeOut_s) {
+  WiFi.hostname(HOST_NAME);             //设置设备名
+  Serial.println("进入connectToWiFi()函数");
+  WiFi.mode(WIFI_STA);                        //设置为STA模式并连接WIFI
+  WiFi.setAutoConnect(true);                  //设置自动连接    
+  
+  if (wifi_ssid != "")                        //wifi_ssid不为空，意味着从网页读取到wifi
+  {
+    Serial.println("用web配置信息连接.");
+    WiFi.begin(wifi_ssid.c_str(), wifi_pass.c_str()); //c_str(),获取该字符串的指针
+    wifi_ssid = "";
+    wifi_pass = "";
+  } 
+  else                                        //未从网页读取到wifi
+  {
+    Serial.println("用nvs保存的信息连接.");
+    //WiFi.begin();                             //begin()不传入参数，默认连接上一次连接成功的wifi
+  }
+ 
+  int Connect_time = 0;                       //用于连接计时，如果长时间连接不成功，复位设备
+  while (WiFi.status() != WL_CONNECTED)       //等待WIFI连接成功
+  {  
+    Serial.print(".");                        //一共打印30个点点
+    digitalWrite(LED, !digitalRead(LED));     
+    delay(500);
+    Connect_time ++;
+                                       
+    if (Connect_time > 2 * timeOut_s)         //长时间连接不上，重新进入配网页面
+    { 
+      digitalWrite(LED, LOW);
+      Serial.println("");                     //主要目的是为了换行符
+      Serial.println("WIFI autoconnect fail, start AP for webconfig now...");
+      wifiConfig();                           //开始配网功能
+      return;                                 //跳出 防止无限初始化
+    }
+  }
+  
+  if (WiFi.status() == WL_CONNECTED)          //如果连接成功
+  {
+    Serial.println("WIFI connect Success");
+    Serial.printf("SSID:%s", WiFi.SSID().c_str());
+    Serial.printf(", PSW:%s\r\n", WiFi.psk().c_str());
+    Serial.print("LocalIP:");
+    Serial.print(WiFi.localIP());
+    Serial.print(" ,GateIP:");
+    Serial.println(WiFi.gatewayIP());
+    Serial.print("WIFI status is:");
+    Serial.print(WiFi.status());
+    server.stop();                            //停止开发板所建立的网络服务器。
+  }
+}
+ 
+/*
+ * 配置配网功能
+ */
+void wifiConfig() 
+{
+  initSoftAP();   
+  initDNS();        
+  initWebServer();  
+  scanWiFi();       
+}
+ 
+ 
+/*
+ * 删除保存的wifi信息，这里的删除是删除存储在flash的信息。删除后wifi读不到上次连接的记录，需重新配网
+ */
+void restoreWiFi() {
+  delay(500);
+  esp_wifi_restore();  //删除保存的wifi信息
+  Serial.println("连接信息已清空,准备重启设备..");
+}
+ 
+/*
+ * 检查wifi是否已经连接
+ */
+void checkConnect(bool reConnect) 
+{
+  if (WiFi.status() != WL_CONNECTED)           //wifi连接失败
+  {
+    if (digitalRead(LED) != LOW) 
+      digitalWrite(LED, LOW);
+    if (reConnect == true && WiFi.getMode() != WIFI_AP && WiFi.getMode() != WIFI_AP_STA ) 
+    {
+      Serial.println("WIFI未连接.");
+      Serial.println("WiFi Mode:");
+      Serial.println(WiFi.getMode());
+      Serial.println("正在连接WiFi...");
+      connectToWiFi(connectTimeOut_s);          //连接wifi函数 
+    }
+  } 
+  else if (digitalRead(LED) != HIGH)  
+    digitalWrite(LED, HIGH);                    //wifi连接成功
+}
+
+ 
+void checkDNS_HTTP()
+{
+  dnsServer.processNextRequest();   //检查客户端DNS请求
+  server.handleClient();            //检查客户端(浏览器)http请求
+}
+ 
