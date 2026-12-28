@@ -1,1 +1,79 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgPEFkYWZydWl0X1NlbnNvci5oPgojaW5jbHVkZSA8REhULmg+CiNpbmNsdWRlIDxESFRfVS5oPgojaW5jbHVkZSA8V2lGaS5oPgoKCiNkZWZpbmUgREhUUElOIDQKI2RlZmluZSBESFRUWVBFIERIVDExCiNkZWZpbmUgQURDUElOIDM1Cgpjb25zdCBjaGFyKiBzc2lkID0gIllPVVJfQVBfU1NJRCI7ICAKY29uc3QgY2hhciogcGFzc3dvcmQgPSAiWU9VUl9XSUZJX1BBU1NXT1JEIjsKCldpRmlTZXJ2ZXIgc2VydmVyKDgwKTsgCkRIVF9VbmlmaWVkIGRodChESFRQSU4sREhUVFlQRSk7IApmbG9hdCB0ZW1wLGxpZ2h0LGh1bWkgPSAwLjA7IAp2b2lkIGdldF9zZXJzb3JfZGF0YSgpCnsKICBzZW5zb3JzX2V2ZW50X3QgZXZlbnQgOyAKICBkaHQudGVtcGVyYXR1cmUoKS5nZXRFdmVudCgmZXZlbnQpOwogIHRlbXAgPSBldmVudC50ZW1wZXJhdHVyZTsKICBkaHQuaHVtaWRpdHkoKS5nZXRFdmVudCgmZXZlbnQpOyAKICBodW1pID0gZXZlbnQucmVsYXRpdmVfaHVtaWRpdHk7CiAgbGlnaHQgPSBhbmFsb2dSZWFkKEFEQ1BJTik7IAogIAp9CnZvaWQgc2V0dXAoKSB7CiAgU2VyaWFsLmJlZ2luKDExNTIwMCk7CiAgU2VyaWFsLnByaW50bG4oInRlc3QiKTsgCiAgCiAgV2lGaS5zb2Z0QVAoc3NpZCwgcGFzc3dvcmQpOyAgCiAgSVBBZGRyZXNzIG15SVAgPSBXaUZpLnNvZnRBUElQKCk7ICAKICBTZXJpYWwucHJpbnQoIkFQIElQIGFkZHJlc3M6ICIpOyAgCiAgU2VyaWFsLnByaW50bG4obXlJUCk7ICAKICAKICBzZXJ2ZXIuYmVnaW4oKTsgCn0KCnZvaWQgbG9vcCgpIHsKICBXaUZpQ2xpZW50IGNsaWVudCA9ICBzZXJ2ZXIuYXZhaWxhYmxlKCk7CiAgZ2V0X3NlcnNvcl9kYXRhKCk7CiAgaWYoY2xpZW50KQogIHsKICAgIFNlcmlhbC5wcmludGxuKCJOZXcgY2xpZW50Iik7CiAgICB3aGlsZShjbGllbnQuY29ubmVjdGVkKCkpCiAgICB7CiAgICAgIGlmKGNsaWVudC5hdmFpbGFibGUoKSkKICAgICAgewogICAgICAgIFN0cmluZyBsaW5lID0gIGNsaWVudC5yZWFkU3RyaW5nVW50aWwoJ1xyJyk7CiAgICAgICAgaWYobGluZSA9PSAiIikKICAgICAgICB7CiAgICAgICAgICBicmVhazsKICAgICAgICB9IAogICAgICAgIGlmIChsaW5lLmVuZHNXaXRoKCJHRVQgLyBIVFRQLzEuMSIpKSAKICAgICAgICB7ICAKICAgICAgICAgIGNsaWVudC5wcmludGxuKCJIVFRQLzEuMSAyMDAgT0siKTsgIAogICAgICAgICAgY2xpZW50LnByaW50bG4oIkNvbnRlbnQtVHlwZTogdGV4dC9odG1sIik7ICAKICAgICAgICAgIGNsaWVudC5wcmludGxuKCIiKTsgIAogICAgICAgICAgY2xpZW50LnByaW50bG4oIjwhRE9DVFlQRSBIVE1MPjxodG1sPiIpOyAgCiAgICAgICAgICBjbGllbnQucHJpbnRsbigiPGhlYWQ+PHRpdGxlPkVTUDMyIERIVCBUZW1wZXJhdHVyZSBhbmQgSHVtaWRpdHk8L3RpdGxlPjwvaGVhZD4iKTsgIAogICAgICAgICAgY2xpZW50LnByaW50bG4oIjxib2R5PiIpOyAgCiAgICAgICAgICBjbGllbnQucHJpbnQoIlRlbXBlcmF0dXJlOiAiKTsgIAogICAgICAgICAgY2xpZW50LnByaW50KHRlbXApOyAgCiAgICAgICAgICBjbGllbnQucHJpbnQoIiBDICIpOyAgCiAgICAgICAgICBjbGllbnQucHJpbnQoIkh1bWlkaXR5OiAiKTsgIAogICAgICAgICAgY2xpZW50LnByaW50KGh1bWkpOyAgCiAgICAgICAgICBjbGllbnQucHJpbnRsbigiJSIpOyAgCiAgICAgICAgICBjbGllbnQucHJpbnRsbigiPC9ib2R5PjwvaHRtbD4iKTsgCiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBjbGllbnQuc3RvcCgpOwogICAgU2VyaWFsLnByaW50bG4oIkNsaWVudCBkaXNjb25uZWN0ZWQiKTsKICB9CiAgcHJpbnRmKCJ0ZW1wOiUuMWYsaHVtaTolLjFmXG4iLHRlbXAsaHVtaSk7CiAgZGVsYXkoMTAwMCk7Cn0KCg==
+#include <Arduino.h>
+#include <Adafruit_Sensor.h>
+#include <DHT.h>
+#include <DHT_U.h>
+#include <WiFi.h>
+
+
+#define DHTPIN 4
+#define DHTTYPE DHT11
+#define ADCPIN 35
+
+const char* ssid = "YOUR_AP_SSID";  
+const char* password = "YOUR_WIFI_PASSWORD";
+
+WiFiServer server(80); 
+DHT_Unified dht(DHTPIN,DHTTYPE); 
+float temp,light,humi = 0.0; 
+void get_sersor_data()
+{
+  sensors_event_t event ; 
+  dht.temperature().getEvent(&event);
+  temp = event.temperature;
+  dht.humidity().getEvent(&event); 
+  humi = event.relative_humidity;
+  light = analogRead(ADCPIN); 
+  
+}
+void setup() {
+  Serial.begin(115200);
+  Serial.println("test"); 
+  
+  WiFi.softAP(ssid, password);  
+  IPAddress myIP = WiFi.softAPIP();  
+  Serial.print("AP IP address: ");  
+  Serial.println(myIP);  
+  
+  server.begin(); 
+}
+
+void loop() {
+  WiFiClient client =  server.available();
+  get_sersor_data();
+  if(client)
+  {
+    Serial.println("New client");
+    while(client.connected())
+    {
+      if(client.available())
+      {
+        String line =  client.readStringUntil('\r');
+        if(line == "")
+        {
+          break;
+        } 
+        if (line.endsWith("GET / HTTP/1.1")) 
+        {  
+          client.println("HTTP/1.1 200 OK");  
+          client.println("Content-Type: text/html");  
+          client.println("");  
+          client.println("<!DOCTYPE HTML><html>");  
+          client.println("<head><title>ESP32 DHT Temperature and Humidity</title></head>");  
+          client.println("<body>");  
+          client.print("Temperature: ");  
+          client.print(temp);  
+          client.print(" C ");  
+          client.print("Humidity: ");  
+          client.print(humi);  
+          client.println("%");  
+          client.println("</body></html>"); 
+        }
+      }
+    }
+    client.stop();
+    Serial.println("Client disconnected");
+  }
+  printf("temp:%.1f,humi:%.1f\n",temp,humi);
+  delay(1000);
+}
+
