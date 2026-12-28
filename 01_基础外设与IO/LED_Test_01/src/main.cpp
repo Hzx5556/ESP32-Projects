@@ -1,1 +1,38 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KCiNkZWZpbmUgRDMgIDE0ICAKI2RlZmluZSBENCAgMjcgCiNkZWZpbmUgRDUgIDI2CiNkZWZpbmUgRDYgIDMzIAoKCnZvaWQgc2V0dXAoKSB7CiAgcGluTW9kZShEMyxPVVRQVVQpOwogIHBpbk1vZGUoRDQsT1VUUFVUKTsKICBwaW5Nb2RlKEQ1LE9VVFBVVCk7CiAgcGluTW9kZShENixPVVRQVVQpOwp9CnZvaWQgTEVEX2J1bGluaygpCnsKICBkaWdpdGFsV3JpdGUoRDMsSElHSCk7CiAgZGVsYXkoNTAwKTsKICBkaWdpdGFsV3JpdGUoRDQsSElHSCk7CiAgZGVsYXkoNTAwKTsKICBkaWdpdGFsV3JpdGUoRDUsSElHSCk7CiAgZGVsYXkoNTAwKTsKICBkaWdpdGFsV3JpdGUoRDYsSElHSCk7CiAgZGVsYXkoNTAwKTsKCiAgZGlnaXRhbFdyaXRlKEQzLExPVyk7CiAgZGVsYXkoNTAwKTsKICBkaWdpdGFsV3JpdGUoRDQsTE9XKTsKICBkZWxheSg1MDApOwogIGRpZ2l0YWxXcml0ZShENSxMT1cpOwogIGRlbGF5KDUwMCk7CiAgZGlnaXRhbFdyaXRlKEQ2LExPVyk7CiAgZGVsYXkoNTAwKTsKfQp2b2lkIGxvb3AoKSB7CiAgTEVEX2J1bGluaygpOwp9Cgo=
+#include <Arduino.h>
+
+#define D3  14  
+#define D4  27 
+#define D5  26
+#define D6  33 
+
+
+void setup() {
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+}
+void LED_bulink()
+{
+  digitalWrite(D3,HIGH);
+  delay(500);
+  digitalWrite(D4,HIGH);
+  delay(500);
+  digitalWrite(D5,HIGH);
+  delay(500);
+  digitalWrite(D6,HIGH);
+  delay(500);
+
+  digitalWrite(D3,LOW);
+  delay(500);
+  digitalWrite(D4,LOW);
+  delay(500);
+  digitalWrite(D5,LOW);
+  delay(500);
+  digitalWrite(D6,LOW);
+  delay(500);
+}
+void loop() {
+  LED_bulink();
+}
+
