@@ -1,1 +1,74 @@
-I2luY2x1ZGUgPEJMRURldmljZS5oPgojaW5jbHVkZSA8QkxFU2VydmVyLmg+CiNpbmNsdWRlIDxCTEVVdGlscy5oPgojaW5jbHVkZSA8QkxFMjkwMi5oPgojaW5jbHVkZSA8QXJkdWluby5oPgpCTEVDaGFyYWN0ZXJpc3RpYyAqcENoYXJhY3RlcmlzdGljOwpib29sIGRldmljZUNvbm5lY3RlZCA9IGZhbHNlOwpjaGFyIEJMRWJ1ZlszMl0gPSB7MH07CnVpbnQzMl90IGNudCA9IDA7CiAKI2RlZmluZSBTRVJWSUNFX1VVSUQgICAgICAgICAgICI2RTQwMDAwMS1CNUEzLUYzOTMtRTBBOS1FNTBFMjREQ0NBOUUiIC8vIFVBUlQgc2VydmljZSBVVUlECiNkZWZpbmUgQ0hBUkFDVEVSSVNUSUNfVVVJRF9SWCAiNkU0MDAwMDItQjVBMy1GMzkzLUUwQTktRTUwRTI0RENDQTlFIgojZGVmaW5lIENIQVJBQ1RFUklTVElDX1VVSURfVFggIjZFNDAwMDAzLUI1QTMtRjM5My1FMEE5LUU1MEUyNERDQ0E5RSIKCi8qCiAgICDmnI3liqHlmajlm57osIPvvJoKICAgICAg5b2TQkxF5pyN5Yqh5Zmo5LiO5Y+m5LiA5LiqQkxF6K6+5aSH5bu656uL6L+e5o6l5pe26LCD55Sob25Db25uZWN077yM5Y+N5LmL77yM6LCD55Sob25EaXNjb25uZWN0CiAqLwpjbGFzcyBNeVNlcnZlckNhbGxiYWNrczogcHVibGljIEJMRVNlcnZlckNhbGxiYWNrcyB7CiAgICB2b2lkIG9uQ29ubmVjdChCTEVTZXJ2ZXIqIHBTZXJ2ZXIpIHsKICAgICAgZGV2aWNlQ29ubmVjdGVkID0gdHJ1ZTsKICAgIH07CiAKICAgIHZvaWQgb25EaXNjb25uZWN0KEJMRVNlcnZlciogcFNlcnZlcikgewogICAgICBkZXZpY2VDb25uZWN0ZWQgPSBmYWxzZTsKICAgIH0KfTsKIAoKCnZvaWQgc2V0dXAoKSB7CiAgU2VyaWFsLmJlZ2luKDExNTIwMCk7CiAgLy8gQ3JlYXRlIHRoZSBCTEUgRGV2aWNlCiAgQkxFRGV2aWNlOjppbml0KCJFU1AzMiBCTEUgVGVzdCIpOyAKICAKICAvLyDliJvlu7rok53niZnmnI3liqHlmagKICBCTEVTZXJ2ZXIgKnBTZXJ2ZXIgPSBCTEVEZXZpY2U6OmNyZWF0ZVNlcnZlcigpOyAvL+WIm+W7uuWunuS+i++8jOaKiuWcsOWdgOWtmOWCqOWcqOaMh+mSiOS4rQogIHBTZXJ2ZXItPnNldENhbGxiYWNrcyhuZXcgTXlTZXJ2ZXJDYWxsYmFja3MoKSk7IC8v5Yib5bu65Zue6LCD77yMCiAgCiAgLy8gLy8g5Yib5bu65bm/5pKt5pyN5Yqh55qEVVVJRAogIEJMRVNlcnZpY2UgKnBTZXJ2aWNlID0gcFNlcnZlci0+Y3JlYXRlU2VydmljZShTRVJWSUNFX1VVSUQpOwogIAogIC8v5Yib5bu65bm/5pKt5pyN5Yqh55qEVVVJRAogIHBDaGFyYWN0ZXJpc3RpYyA9IHBTZXJ2aWNlLT5jcmVhdGVDaGFyYWN0ZXJpc3RpYyhDSEFSQUNURVJJU1RJQ19VVUlEX1RYLCBCTEVDaGFyYWN0ZXJpc3RpYzo6UFJPUEVSVFlfTk9USUZZKTsKICAgICAgICAgICAgICAgICAgIAogIHBDaGFyYWN0ZXJpc3RpYy0+YWRkRGVzY3JpcHRvcihuZXcgQkxFMjkwMigpKTsKICAKICBCTEVDaGFyYWN0ZXJpc3RpYyAqcENoYXJhY3RlcmlzdGljID0gcFNlcnZpY2UtPmNyZWF0ZUNoYXJhY3RlcmlzdGljKENIQVJBQ1RFUklTVElDX1VVSURfUlgsIEJMRUNoYXJhY3RlcmlzdGljOjpQUk9QRVJUWV9XUklURSk7CiAgCiAgcENoYXJhY3RlcmlzdGljLT5zZXRDYWxsYmFja3MobmV3IE15Q2FsbGJhY2tzKCkpOwogIAogIC8vIOW8gOWni+iTneeJmeacjeWKoQogIHBTZXJ2aWNlLT5zdGFydCgpOwogIAogIC8vIOW8gOWni+W5v+aSrQogIHBTZXJ2ZXItPmdldEFkdmVydGlzaW5nKCktPnN0YXJ0KCk7CiAgU2VyaWFsLnByaW50bG4oIldhaXRpbmcgYSBjbGllbnQgY29ubmVjdGlvbiB0byBub3RpZnkuLi4iKTsKICB9CiAKdm9pZCBsb29wKCkgewogIGlmIChkZXZpY2VDb25uZWN0ZWQpIHsvL+iuvuWkh+i/nuaOpeWQju+8jOavj+enkumSn+WPkemAgXR4VmFsdWXjgIIKICAgIG1lbXNldChCTEVidWYsIDAsIDMyKTsKICAgIG1lbWNweShCTEVidWYsIChjaGFyKikiSGVsbG8gQkxFIEFQUCEiLCAzMik7IAogICAgcENoYXJhY3RlcmlzdGljLT5zZXRWYWx1ZShCTEVidWYpOwogICAgCiAgICBwQ2hhcmFjdGVyaXN0aWMtPm5vdGlmeSgpOyAvLyBTZW5kIHRoZSB2YWx1ZSB0byB0aGUgYXBwIQogICAgU2VyaWFsLnByaW50KCIqKiogU2VudCBWYWx1ZTogIik7CiAgICBTZXJpYWwucHJpbnQoQkxFYnVmKTsKICAgIFNlcmlhbC5wcmludGxuKCIgKioqIik7CiAgfQogIGRlbGF5KDEwMDApOwp9CgoK
+#include <BLEDevice.h>
+#include <BLEServer.h>
+#include <BLEUtils.h>
+#include <BLE2902.h>
+#include <Arduino.h>
+BLECharacteristic *pCharacteristic;
+bool deviceConnected = false;
+char BLEbuf[32] = {0};
+uint32_t cnt = 0;
+ 
+#define SERVICE_UUID           "6E400001-B5A3-F393-E0A9-E50E24DCCA9E" // UART service UUID
+#define CHARACTERISTIC_UUID_RX "6E400002-B5A3-F393-E0A9-E50E24DCCA9E"
+#define CHARACTERISTIC_UUID_TX "6E400003-B5A3-F393-E0A9-E50E24DCCA9E"
+
+/*
+    服务器回调：
+      当BLE服务器与另一个BLE设备建立连接时调用onConnect，反之，调用onDisconnect
+ */
+class MyServerCallbacks: public BLEServerCallbacks {
+    void onConnect(BLEServer* pServer) {
+      deviceConnected = true;
+    };
+ 
+    void onDisconnect(BLEServer* pServer) {
+      deviceConnected = false;
+    }
+};
+ 
+
+
+void setup() {
+  Serial.begin(115200);
+  // Create the BLE Device
+  BLEDevice::init("ESP32 BLE Test"); 
+  
+  // 创建蓝牙服务器
+  BLEServer *pServer = BLEDevice::createServer(); //创建实例，把地址存储在指针中
+  pServer->setCallbacks(new MyServerCallbacks()); //创建回调，
+  
+  // // 创建广播服务的UUID
+  BLEService *pService = pServer->createService(SERVICE_UUID);
+  
+  //创建广播服务的UUID
+  pCharacteristic = pService->createCharacteristic(CHARACTERISTIC_UUID_TX, BLECharacteristic::PROPERTY_NOTIFY);
+                   
+  pCharacteristic->addDescriptor(new BLE2902());
+  
+  BLECharacteristic *pCharacteristic = pService->createCharacteristic(CHARACTERISTIC_UUID_RX, BLECharacteristic::PROPERTY_WRITE);
+  
+  pCharacteristic->setCallbacks(new MyCallbacks());
+  
+  // 开始蓝牙服务
+  pService->start();
+  
+  // 开始广播
+  pServer->getAdvertising()->start();
+  Serial.println("Waiting a client connection to notify...");
+  }
+ 
+void loop() {
+  if (deviceConnected) {//设备连接后，每秒钟发送txValue。
+    memset(BLEbuf, 0, 32);
+    memcpy(BLEbuf, (char*)"Hello BLE APP!", 32); 
+    pCharacteristic->setValue(BLEbuf);
+    
+    pCharacteristic->notify(); // Send the value to the app!
+    Serial.print("*** Sent Value: ");
+    Serial.print(BLEbuf);
+    Serial.println(" ***");
+  }
+  delay(1000);
+}
+
+
