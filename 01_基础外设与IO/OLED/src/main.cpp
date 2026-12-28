@@ -1,1 +1,29 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KCi8vIOa3u+WKoOS4ieS4qklJQ+eahOWktOaWh+S7tgojaW5jbHVkZSA8V2lyZS5oPgojaW5jbHVkZSA8QWRhZnJ1aXRfR0ZYLmg+CiNpbmNsdWRlIDxBZGFmcnVpdF9TU0QxMzA2Lmg+Ci8v5p6E6YCgb2xlZOWvueixoQpBZGFmcnVpdF9TU0QxMzA2IG9sZWQoMTI4LDY0LCZXaXJlKTsKdm9pZCBpbml0X29sZWQoKQp7CiAgV2lyZS5iZWdpbigyMSwyMiwxMDAwMDApOyAgICAgICAgICAgICAgLy/liJ3lp4vljJZJSUMKICBvbGVkLmJlZ2luKFNTRDEzMDZfU1dJVENIQ0FQVkNDLDB4M0MpOyAvL+WIneWni+WMlk9MRUQKICBvbGVkLmNsZWFyRGlzcGxheSgpOyAgICAgICAgICAgICAgICAgICAvL+a4heepuuaYvuekuuWGheWtmAogIG9sZWQuc2V0VGV4dENvbG9yKFNTRDEzMDZfV0hJVEUpOyAgICAgIC8v6K6+572u5pi+56S66aKc6ImyCiAgb2xlZC5zZXRUZXh0U2l6ZSgxKTsgICAgICAgICAgICAgICAgICAgLy/lrZfkvZPvvJogMe+8mjZ4OCAyOjEyeDE2IDM6MTh4MjQKfQp2b2lkIHNldHVwKCkgewogIGluaXRfb2xlZCgpOwp9Cgp2b2lkIGxvb3AoKSB7CiAgb2xlZC5jbGVhckRpc3BsYXkoKTsKICBvbGVkLnNldFRleHRTaXplKDIpOwogIG9sZWQuc2V0Q3Vyc29yKDIsMik7CiAgb2xlZC5wcmludCgiT0xFRCBPSyIpOwogIG9sZWQuZGlzcGxheSgpOwoKCn0K
+#include <Arduino.h>
+
+// 添加三个IIC的头文件
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+//构造oled对象
+Adafruit_SSD1306 oled(128,64,&Wire);
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(1);                   //字体： 1：6x8 2:12x16 3:18x24
+}
+void setup() {
+  init_oled();
+}
+
+void loop() {
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setCursor(2,2);
+  oled.print("OLED OK");
+  oled.display();
+
+
+}
