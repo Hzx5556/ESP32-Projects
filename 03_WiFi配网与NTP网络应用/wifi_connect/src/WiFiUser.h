@@ -1,1 +1,32 @@
-I2lmbmRlZiBfX1dJRklVU0VSX0hfXwojZGVmaW5lIF9fV0lGSVVTRVJfSF9fCiAKI2luY2x1ZGUgPFdpRmkuaD4KI2luY2x1ZGUgPEROU1NlcnZlci5oPgojaW5jbHVkZSA8V2ViU2VydmVyLmg+CiNpbmNsdWRlIDxFU1BtRE5TLmg+ICAgICAgLy/nlKjkuo7orr7lpIfln5/lkI0gTUROUy5iZWdpbigiZXNwMzIiKQojaW5jbHVkZSA8ZXNwX3dpZmkuaD4gICAgIC8v55So5LqOZXNwX3dpZmlfcmVzdG9yZSgpIOWIoOmZpOS/neWtmOeahHdpZmnkv6Hmga8KIApleHRlcm4gY29uc3QgaW50IExFRDsgICAgICAgICAgICAgICAgICAgICAgICAgLy/orr7nva5MRUTlvJXohJoKZXh0ZXJuIGNvbnN0IGNoYXIqIEhPU1RfTkFNRTsgICAgICAgICAgICAgICAgIC8v6K6+572u6K6+5aSH5ZCNCmV4dGVybiBpbnQgY29ubmVjdFRpbWVPdXRfczsgICAgICAgICAgICAgICAgIC8vV2lGaei/nuaOpei2heaXtuaXtumXtO+8jOWNleS9jeenkgogCi8vPT09PT09PT09PT3pnIDopoHosIPnlKjnmoTlh73mlbA9PT09PT09PT09PQp2b2lkIGNoZWNrQ29ubmVjdChib29sIHJlQ29ubmVjdCk7ICAgIC8v5qOA5rWLd2lmaeaYr+WQpuW3sue7j+i/nuaOpQp2b2lkIHJlc3RvcmVXaUZpKCk7ICAgICAgICAgICAgICAgICAgIC8v5Yig6Zmk5L+d5a2Y55qEd2lmaeS/oeaBrwp2b2lkIExFRGluaXQoKTsgICAgICAgICAgICAgICAgICAgICAgIC8vTEVE5Yid5aeL5YyWCnZvaWQgY2hlY2tETlNfSFRUUCgpOyAgICAgICAgICAgICAgICAgLy/mo4DmtYvlrqLmiLfnq69ETlMmSFRUUOivt+axggp2b2lkIGNvbm5lY3RUb1dpRmkoaW50IHRpbWVPdXRfcyk7ICAgIC8v6L+e5o6lV2lGaQogCi8vPT09PT09PT09PT3lhoXpg6jlh73mlbA9PT09PT09PT09PQp2b2lkIGhhbmRsZVJvb3QoKTsgICAgICAgICAgICAgICAgICAgIC8v5aSE55CG572R56uZ5qC555uu5b2V55qE6K6/6Zeu6K+35rGCCnZvaWQgaGFuZGxlQ29uZmlnV2lmaSgpIDsgICAgICAgICAgICAgLy/mj5DkuqTmlbDmja7lkI7nmoTmj5DnpLrpobXpnaIKdm9pZCBoYW5kbGVOb3RGb3VuZCgpOyAgICAgICAgICAgICAgICAvL+WkhOeQhjQwNOaDheWGteeahOWHveaVsCdoYW5kbGVOb3RGb3VuZCcKdm9pZCBpbml0U29mdEFQKCk7ICAgICAgICAgICAgICAgICAgICAvL+i/m+WFpUFQ5qih5byPCnZvaWQgaW5pdEROUygpOyAgICAgICAgICAgICAgICAgICAgICAgLy/lvIDlkK9ETlPmnI3liqHlmagKdm9pZCBpbml0V2ViU2VydmVyKCk7ICAgICAgICAgICAgICAgICAvL+WIneWni+WMlldlYlNlcnZlcgpib29sIHNjYW5XaUZpKCk7ICAgICAgICAgICAgICAgICAgICAgIC8v5omr5o+P6ZmE6L+R55qEV2lGae+8jOS4uuS6huaYvuekuuWcqOmFjee9keeVjOmdogp2b2lkIHdpZmlDb25maWcoKTsgICAgICAgICAgICAgICAgICAgIC8v6YWN572u6YWN572R5Yqf6IO9CnZvaWQgYmxpbmtMRUQoaW50IGxlZCwgaW50IG4sIGludCB0KTsgLy9MRUTpl6rng4Hlh73mlbAgICAgICAgIC8v55So5LiN5LiKTEVE5Y+v5Yig6ZmkCiAKI2VuZGlm
+#ifndef __WIFIUSER_H__
+#define __WIFIUSER_H__
+ 
+#include <WiFi.h>
+#include <DNSServer.h>
+#include <WebServer.h>
+#include <ESPmDNS.h>      //用于设备域名 MDNS.begin("esp32")
+#include <esp_wifi.h>     //用于esp_wifi_restore() 删除保存的wifi信息
+ 
+extern const int LED;                         //设置LED引脚
+extern const char* HOST_NAME;                 //设置设备名
+extern int connectTimeOut_s;                 //WiFi连接超时时间，单位秒
+ 
+//===========需要调用的函数===========
+void checkConnect(bool reConnect);    //检测wifi是否已经连接
+void restoreWiFi();                   //删除保存的wifi信息
+void LEDinit();                       //LED初始化
+void checkDNS_HTTP();                 //检测客户端DNS&HTTP请求
+void connectToWiFi(int timeOut_s);    //连接WiFi
+ 
+//===========内部函数===========
+void handleRoot();                    //处理网站根目录的访问请求
+void handleConfigWifi() ;             //提交数据后的提示页面
+void handleNotFound();                //处理404情况的函数'handleNotFound'
+void initSoftAP();                    //进入AP模式
+void initDNS();                       //开启DNS服务器
+void initWebServer();                 //初始化WebServer
+bool scanWiFi();                      //扫描附近的WiFi，为了显示在配网界面
+void wifiConfig();                    //配置配网功能
+void blinkLED(int led, int n, int t); //LED闪烁函数        //用不上LED可删除
+ 
+#endif
