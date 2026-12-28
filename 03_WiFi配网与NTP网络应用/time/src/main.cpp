@@ -1,1 +1,114 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgPFdpcmUuaD4KI2luY2x1ZGUgPFdpRmkuaD4KI2luY2x1ZGUgPEFkYWZydWl0X0dGWC5oPgojaW5jbHVkZSA8QWRhZnJ1aXRfU1NEMTMwNi5oPgojaW5jbHVkZSA8c3RyaW5nPgoKY29uc3QgY2hhciAqIElEID0gIllPVVJfV0lGSV9TU0lEIiA7IApjb25zdCBjaGFyICogcGFzc3dvcmQgPSAiWU9VUl9XSUZJX1BBU1NXT1JEIiA7IAoKI2RlZmluZSBEMyAxNCAKI2RlZmluZSBENCAyNyAKI2RlZmluZSBENSAyNiAKI2RlZmluZSBENiAzMyAKI2RlZmluZSBzdzEgMzIKI2RlZmluZSBzdzIgMzkgCkFkYWZydWl0X1NTRDEzMDYgb2xlZCgxMjgsNjQsJldpcmUpOwp2b2lkIGluaXRfb2xlZCgpCnsKICBXaXJlLmJlZ2luKDIxLDIyLDEwMDAwMCk7ICAgICAgICAgICAgICAvL+WIneWni+WMlklJQwogIG9sZWQuYmVnaW4oU1NEMTMwNl9TV0lUQ0hDQVBWQ0MsMHgzQyk7IC8v5Yid5aeL5YyWT0xFRAogIG9sZWQuY2xlYXJEaXNwbGF5KCk7ICAgICAgICAgICAgICAgICAgIC8v5riF56m65pi+56S65YaF5a2YCiAgb2xlZC5zZXRUZXh0Q29sb3IoU1NEMTMwNl9XSElURSk7ICAgICAgLy/orr7nva7mmL7npLrpopzoibIKICBvbGVkLnNldFRleHRTaXplKDMpOyAgICAgICAgICAgICAgICAgICAvL+Wtl+S9k++8miAx77yaNng4IDI6MTJ4MTYgMzoxOHgyNAogIFNlcmlhbDIuYmVnaW4oMTE1MjAwKTsKICBTZXJpYWwuYmVnaW4oMTE1MjAwKTsKfQp2b2lkIGluaXRfaW8oKQp7CiAgcGluTW9kZShEMyxPVVRQVVQpOwogIHBpbk1vZGUoRDQsT1VUUFVUKTsKICBwaW5Nb2RlKEQ1LE9VVFBVVCk7CiAgcGluTW9kZShENixPVVRQVVQpOwogIHBpbk1vZGUoMTIsT1VUUFVUKTsKICBwaW5Nb2RlKHN3MSxJTlBVVF9QVUxMVVApOwogIHBpbk1vZGUoc3cyLElOUFVUX1BVTExVUCk7Cgp9CnZvaWQgd2lmaV9jb25uZWN0KCkKewogICAgV2lGaS5tb2RlKFdJRklfU1RBKSA7CiAgICBXaUZpLnNldEF1dG9SZWNvbm5lY3QodHJ1ZSk7CiAgICBXaUZpLmJlZ2luKElELHBhc3N3b3JkKSA7IAogICAgd2hpbGUoIVdpRmkuaXNDb25uZWN0ZWQoKSkKICAgIHsKICAgICAgICBkaWdpdGFsV3JpdGUoRDYsIWRpZ2l0YWxSZWFkKEQ2KSk7CiAgICAgICAgZGVsYXkoMjAwKTsKICAgICAgICBTZXJpYWwucHJpbnQoIi4iKSA7CiAgICB9CiAgICBkaWdpdGFsV3JpdGUoRDYsSElHSCk7CiAgICBTZXJpYWwucHJpbnRsbigiV2lmaV9jb25uZWN0X3N1Y2Nlc3NmdWwhISIpOwp9CmNvbnN0IGNoYXIgKm50cFNlcnZlciA9ICJwb29sLm50cC5vcmciOwpjb25zdCBsb25nIGdtdE9mZnNldF9zZWMgPSA4ICogMzYwMDsKY29uc3QgaW50IGRheWxpZ2h0T2Zmc2V0X3NlYyA9IDA7CnZvaWQgcHJpbnRMb2NhbHRpbWUoKQp7CiAgY29uZmlnVGltZShnbXRPZmZzZXRfc2VjLGRheWxpZ2h0T2Zmc2V0X3NlYyxudHBTZXJ2ZXIpOwogIHN0cnVjdCB0bSB0aW1laW5mbzsKICBpZighZ2V0TG9jYWxUaW1lKCZ0aW1laW5mbykpCiAgewogICAgU2VyaWFsLnByaW50bG4oIkZhaWxlZCB0byBvYnRhaW4gdGltZSIpOwogICAgcmV0dXJuIDsgCiAgfQogIC8vU2VyaWFsLnByaW50bG4oJnRpbWVpbmZvLCIlRiAlVCAlQSIpIDsKCiAgb2xlZC5jbGVhckRpc3BsYXkoKTsKICBvbGVkLnNldFRleHRTaXplKDIpOwogIG9sZWQuc2V0Q3Vyc29yKDAsMCk7CiAgb2xlZC5wcmludCgmdGltZWluZm8sIiVGIik7CiAgb2xlZC5zZXRUZXh0U2l6ZSgzKTsKICBvbGVkLnNldEN1cnNvcigwLDIwKTsKCiAgb2xlZC5wcmludCgmdGltZWluZm8sIiVUIik7CiAgb2xlZC5zZXRUZXh0U2l6ZSgyKTsKICBvbGVkLnNldEN1cnNvcigzNSw0NSk7CiAgb2xlZC5wcmludCgmdGltZWluZm8sIiVBIik7CgogIG9sZWQuZGlzcGxheSgpOwogIGNoYXIgdGltZVN0clsyMF07CiAgY2hhciBkYXRlU3RyWzIwXTsKICBjaGFyIGRheVN0clsyMF07IAogIHN0cmZ0aW1lKHRpbWVTdHIsIHNpemVvZih0aW1lU3RyKSwgIiVIOiVNOiVTIiwgJnRpbWVpbmZvKTsgIAogIHN0cmZ0aW1lKGRhdGVTdHIsIHNpemVvZihkYXRlU3RyKSwgIiVZLSVtLSVkIiwgJnRpbWVpbmZvKTsKICBzdHJmdGltZShkYXlTdHIsIHNpemVvZihkYXlTdHIpLCAiJUEiLCAmdGltZWluZm8pOyAKICAvL1NlcmlhbC5wcmludGYoIk5vdyB0aW1lICVzXG4iLCB0aW1lU3RyKTsgIAogIC8vU2VyaWFsLnByaW50ZigiTm93IGRhdGUgJXNcbiIsIGRhdGVTdHIpOyAKICAvL1NlcmlhbC5wcmludGYoIkRheSBvZiB0aGUgd2VlazogJXNcbiIsIGRheVN0cik7IAogIC8vU2VyaWFsMi5wcmludGYoIk5vdyB0aW1lICVzIiwgdGltZVN0cik7ICAKICAvL1NlcmlhbDIucHJpbnRmKCJOb3cgZGF0ZSAlcyIsIGRhdGVTdHIpOyAKICAvL1NlcmlhbDIucHJpbnRmKCJEYXkgb2YgdGhlIHdlZWs6ICVzXG4iLCBkYXlTdHIpOyAKICBTZXJpYWwyLnByaW50ZigiTm93IGRhdGUgJXM7Tm93IHRpbWUgJXM7RGF5IG9mIHRoZSB3ZWVrOiVzXG4iLCBkYXRlU3RyLHRpbWVTdHIsZGF5U3RyKTsgCn0Kdm9pZCBzZXR1cCgpIHsKICBpbml0X29sZWQoKTsKICBpbml0X2lvKCk7CiAgd2lmaV9jb25uZWN0KCk7Cn0KdW5zaWduZWQgaW50IGNvdW50ID0gIDAgOyAKCnZvaWQgbG9vcCgpIHsKICBwcmludExvY2FsdGltZSgpOwogIGRpZ2l0YWxXcml0ZShEMywoIWRpZ2l0YWxSZWFkKEQzKSkpOwogIGRlbGF5KDEwMDApOwogIGNvdW50ICsrIDsgCiAgaWYgKGNvdW50ID09IDYwMDApCiAgewogICAgb2xlZC5maWxsU2NyZWVuKDEpOwogICAgY291bnQgPSAwIDsgCiAgICBvbGVkLmRpc3BsYXkoKTsKICB9CiAgCn0KCg==
+#include <Arduino.h>
+#include <Wire.h>
+#include <WiFi.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#include <string>
+
+const char * ID = "YOUR_WIFI_SSID" ; 
+const char * password = "YOUR_WIFI_PASSWORD" ; 
+
+#define D3 14 
+#define D4 27 
+#define D5 26 
+#define D6 33 
+#define sw1 32
+#define sw2 39 
+Adafruit_SSD1306 oled(128,64,&Wire);
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(3);                   //字体： 1：6x8 2:12x16 3:18x24
+  Serial2.begin(115200);
+  Serial.begin(115200);
+}
+void init_io()
+{
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+  pinMode(12,OUTPUT);
+  pinMode(sw1,INPUT_PULLUP);
+  pinMode(sw2,INPUT_PULLUP);
+
+}
+void wifi_connect()
+{
+    WiFi.mode(WIFI_STA) ;
+    WiFi.setAutoReconnect(true);
+    WiFi.begin(ID,password) ; 
+    while(!WiFi.isConnected())
+    {
+        digitalWrite(D6,!digitalRead(D6));
+        delay(200);
+        Serial.print(".") ;
+    }
+    digitalWrite(D6,HIGH);
+    Serial.println("Wifi_connect_successful!!");
+}
+const char *ntpServer = "pool.ntp.org";
+const long gmtOffset_sec = 8 * 3600;
+const int daylightOffset_sec = 0;
+void printLocaltime()
+{
+  configTime(gmtOffset_sec,daylightOffset_sec,ntpServer);
+  struct tm timeinfo;
+  if(!getLocalTime(&timeinfo))
+  {
+    Serial.println("Failed to obtain time");
+    return ; 
+  }
+  //Serial.println(&timeinfo,"%F %T %A") ;
+
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setCursor(0,0);
+  oled.print(&timeinfo,"%F");
+  oled.setTextSize(3);
+  oled.setCursor(0,20);
+
+  oled.print(&timeinfo,"%T");
+  oled.setTextSize(2);
+  oled.setCursor(35,45);
+  oled.print(&timeinfo,"%A");
+
+  oled.display();
+  char timeStr[20];
+  char dateStr[20];
+  char dayStr[20]; 
+  strftime(timeStr, sizeof(timeStr), "%H:%M:%S", &timeinfo);  
+  strftime(dateStr, sizeof(dateStr), "%Y-%m-%d", &timeinfo);
+  strftime(dayStr, sizeof(dayStr), "%A", &timeinfo); 
+  //Serial.printf("Now time %s\n", timeStr);  
+  //Serial.printf("Now date %s\n", dateStr); 
+  //Serial.printf("Day of the week: %s\n", dayStr); 
+  //Serial2.printf("Now time %s", timeStr);  
+  //Serial2.printf("Now date %s", dateStr); 
+  //Serial2.printf("Day of the week: %s\n", dayStr); 
+  Serial2.printf("Now date %s;Now time %s;Day of the week:%s\n", dateStr,timeStr,dayStr); 
+}
+void setup() {
+  init_oled();
+  init_io();
+  wifi_connect();
+}
+unsigned int count =  0 ; 
+
+void loop() {
+  printLocaltime();
+  digitalWrite(D3,(!digitalRead(D3)));
+  delay(1000);
+  count ++ ; 
+  if (count == 6000)
+  {
+    oled.fillScreen(1);
+    count = 0 ; 
+    oled.display();
+  }
+  
+}
+
