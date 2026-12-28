@@ -1,1 +1,70 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KCi8vIOa3u+WKoOS4ieS4qklJQ+eahOWktOaWh+S7tgojaW5jbHVkZSA8V2lyZS5oPgojaW5jbHVkZSA8QWRhZnJ1aXRfR0ZYLmg+CiNpbmNsdWRlIDxBZGFmcnVpdF9TU0QxMzA2Lmg+Ci8v5LiJ5LiqREhU55u45YWz55qE5aS05paH5Lu2CiNpbmNsdWRlIDxBZGFmcnVpdF9TZW5zb3IuaD4KI2luY2x1ZGUgPERIVC5oPgojaW5jbHVkZSA8REhUX1UuaD4KCiNkZWZpbmUgREhUUElOIDQgCiNkZWZpbmUgREhUVFlQRSBESFQxMSAgCiNkZWZpbmUgYWluIDM1IAp1bnNpZ25lZCBpbnQgYWRjX3ZhbHVlID0gMCA7IApmbG9hdCBhZGNfdm9sdCA9IDAuMCA7IApESFRfVW5pZmllZCBkaHQoREhUUElOLERIVFRZUEUpOyAKZmxvYXQgdGVtcCA9IDAuMCA7CmZsb2F0IGh1bSA9MC4wIDsgCmludCBsaWdodCA9IDAgOyAKLy/mnoTpgKBvbGVk5a+56LGhCkFkYWZydWl0X1NTRDEzMDYgb2xlZCgxMjgsNjQsJldpcmUpOwoKdm9pZCBpbml0X29sZWQoKQp7CiAgV2lyZS5iZWdpbigyMSwyMiwxMDAwMDApOyAgICAgICAgICAgICAgLy/liJ3lp4vljJZJSUMKICBvbGVkLmJlZ2luKFNTRDEzMDZfU1dJVENIQ0FQVkNDLDB4M0MpOyAvL+WIneWni+WMlk9MRUQKICBvbGVkLmNsZWFyRGlzcGxheSgpOyAgICAgICAgICAgICAgICAgICAvL+a4heepuuaYvuekuuWGheWtmAogIG9sZWQuc2V0VGV4dENvbG9yKFNTRDEzMDZfV0hJVEUpOyAgICAgIC8v6K6+572u5pi+56S66aKc6ImyCiAgb2xlZC5zZXRUZXh0U2l6ZSgzKTsgICAgICAgICAgICAgICAgICAgLy/lrZfkvZPvvJogMe+8mjZ4OCAyOjEyeDE2IDM6MTh4MjQKfQp2b2lkIGdldF9ESFQxMSgpCnsKICBkaHQuYmVnaW4oKTsKICBzZW5zb3JzX2V2ZW50X3QgZXZlbnQgOyAKICBkaHQudGVtcGVyYXR1cmUoKS5nZXRFdmVudCgmZXZlbnQpOwogIHRlbXAgPSBldmVudC50ZW1wZXJhdHVyZTsKICBkaHQuaHVtaWRpdHkoKS5nZXRFdmVudCgmZXZlbnQpOwogIGh1bSA9IGV2ZW50LnJlbGF0aXZlX2h1bWlkaXR5OwogIFNlcmlhbC5wcmludGYoIua4qeW6pjolLjFmLOa5v+W6pjolLjFmIix0ZW1wLGh1bSk7CiAgU2VyaWFsLnByaW50bG4oKTsKfQoKdm9pZCBzZXR1cCgpIHsKICBpbml0X29sZWQoKTsKICBTZXJpYWwuYmVnaW4oMTE1MjAwKTsKICBvbGVkLnByaW50KCJPSyEiKTsKICBvbGVkLmRpc3BsYXkoKTsKfQp2b2lkIHJlYWRfYWRjX3RvX3ZhbHVlKCkKewogIGFkY192YWx1ZSA9IGFuYWxvZ1JlYWQoYWluKTsKICBhZGNfdm9sdCA9IGFkY192YWx1ZSAqICgzLjMgLyA0MDk1KTsKICBsaWdodCA9IGFkY192b2x0ICogMjUwIDsgCiAgb2xlZC5wcmludGYoImxpZzogJWQiLGxpZ2h0KTsKfQp2b2lkIGxvb3AoKSB7CiAgZ2V0X0RIVDExKCk7CiAgb2xlZC5jbGVhckRpc3BsYXkoKTsKICBvbGVkLnNldFRleHRTaXplKDIpOwogIG9sZWQuc2V0Q3Vyc29yKDAsMCk7CiAgb2xlZC5wcmludGYoInRlbXA6ICUuMWYiLHRlbXApOwogIG9sZWQuc2V0Q3Vyc29yKDAsMTYpOwogIG9sZWQucHJpbnRmKCJodW06ICUuMWYiLGh1bSk7CiAgb2xlZC5zZXRDdXJzb3IoMCwzMik7CiAgcmVhZF9hZGNfdG9fdmFsdWUoKTsKCiAgb2xlZC5kaXNwbGF5KCk7CiAgZGVsYXkoNTAwKTsKfQo=
+#include <Arduino.h>
+
+// 添加三个IIC的头文件
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+//三个DHT相关的头文件
+#include <Adafruit_Sensor.h>
+#include <DHT.h>
+#include <DHT_U.h>
+
+#define DHTPIN 4 
+#define DHTTYPE DHT11  
+#define ain 35 
+unsigned int adc_value = 0 ; 
+float adc_volt = 0.0 ; 
+DHT_Unified dht(DHTPIN,DHTTYPE); 
+float temp = 0.0 ;
+float hum =0.0 ; 
+int light = 0 ; 
+//构造oled对象
+Adafruit_SSD1306 oled(128,64,&Wire);
+
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(3);                   //字体： 1：6x8 2:12x16 3:18x24
+}
+void get_DHT11()
+{
+  dht.begin();
+  sensors_event_t event ; 
+  dht.temperature().getEvent(&event);
+  temp = event.temperature;
+  dht.humidity().getEvent(&event);
+  hum = event.relative_humidity;
+  Serial.printf("温度:%.1f,湿度:%.1f",temp,hum);
+  Serial.println();
+}
+
+void setup() {
+  init_oled();
+  Serial.begin(115200);
+  oled.print("OK!");
+  oled.display();
+}
+void read_adc_to_value()
+{
+  adc_value = analogRead(ain);
+  adc_volt = adc_value * (3.3 / 4095);
+  light = adc_volt * 250 ; 
+  oled.printf("lig: %d",light);
+}
+void loop() {
+  get_DHT11();
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setCursor(0,0);
+  oled.printf("temp: %.1f",temp);
+  oled.setCursor(0,16);
+  oled.printf("hum: %.1f",hum);
+  oled.setCursor(0,32);
+  read_adc_to_value();
+
+  oled.display();
+  delay(500);
+}
