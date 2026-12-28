@@ -1,1 +1,34 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KCiNkZWZpbmUgRDMgIDE0ICAKI2RlZmluZSBENCAgMjcgCiNkZWZpbmUgRDUgIDI2CiNkZWZpbmUgRDYgIDMzIAoKdm9pZCBpbml0X1BXTSgpCnsKICBsZWRjU2V0dXAoMSwxMjgsOCk7CiAgbGVkY0F0dGFjaFBpbihEMywxKTsgIAp9CnZvaWQgbGVkX2JyZWF0aGUoKQp7CiAgaW50IGkgOyAKICBmb3IoaSA9IDAgOyBpIDw9IDI1NSA7IGkgKysgKQogIHsKICAgIGxlZGNXcml0ZSgxLGkpOwogICAgZGVsYXkoNSk7CiAgfQogICAgZm9yKGkgPSAwIDsgaSA8PSAyNTUgOyBpICsrICkKICB7CiAgICBsZWRjV3JpdGUoMSwyNTUgLSBpKTsKICAgIGRlbGF5KDUpOwogIH0KfQp2b2lkIHNldHVwKCkgewogIGluaXRfUFdNKCk7Cgp9Cgp2b2lkIGxvb3AoKSB7CiAgICBsZWRfYnJlYXRoZSgpOwp9Cg==
+#include <Arduino.h>
+
+#define D3  14  
+#define D4  27 
+#define D5  26
+#define D6  33 
+
+void init_PWM()
+{
+  ledcSetup(1,128,8);
+  ledcAttachPin(D3,1);  
+}
+void led_breathe()
+{
+  int i ; 
+  for(i = 0 ; i <= 255 ; i ++ )
+  {
+    ledcWrite(1,i);
+    delay(5);
+  }
+    for(i = 0 ; i <= 255 ; i ++ )
+  {
+    ledcWrite(1,255 - i);
+    delay(5);
+  }
+}
+void setup() {
+  init_PWM();
+
+}
+
+void loop() {
+    led_breathe();
+}
