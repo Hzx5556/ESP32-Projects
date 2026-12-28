@@ -1,1 +1,36 @@
-I2luY2x1ZGUgIldpRmlVc2VyLmgiCiAKY29uc3QgaW50IHJlc2V0UGluID0gMDsgICAgICAgICAgICAgICAgICAgIC8v6K6+572u6YeN572u5oyJ6ZSu5byV6ISaLOeUqOS6juWIoOmZpFdpRmnkv6Hmga8KaW50IGNvbm5lY3RUaW1lT3V0X3MgPSAxMDsgICAgICAgICAgICAgICAgIC8vV2lGaei/nuaOpei2heaXtuaXtumXtO+8jOWNleS9jeenkgogCnZvaWQgc2V0dXAoKSAKewogIHBpbk1vZGUocmVzZXRQaW4sIElOUFVUX1BVTExVUCk7ICAgICAvL+aMiemUruS4iuaLiei+k+WFpeaooeW8jyjpu5jorqTpq5jnlLXlubPovpPlhaUs5oyJ5LiL5pe25LiL5ouJ5o6l5Yiw5L2O55S15bmzKQogIFNlcmlhbC5iZWdpbig5NjAwKTsgICAgICAgICAgICAgICAgLy/ms6LnibnnjocKCiAgY29ubmVjdFRvV2lGaShjb25uZWN0VGltZU91dF9zKTsgICAgIC8v6L+e5o6ld2lmae+8jOS8oOWFpeeahOaYr3dpZmnov57mjqXnrYnlvoXml7bpl7QxNXMKfQogCnZvaWQgbG9vcCgpIAp7CiAgaWYgKCFkaWdpdGFsUmVhZChyZXNldFBpbikpIC8v6ZW/5oyJNeenkihQMCnmuIXpmaTnvZHnu5zphY3nva7kv6Hmga8KICB7CiAgICBkZWxheSg1MDAwKTsgICAgICAgICAgICAgIC8v5ZOI5ZOI5ZOI5ZOI77yM6L+Z5qC35LiN5YeG56GuCiAgICBpZiAoIWRpZ2l0YWxSZWFkKHJlc2V0UGluKSkgCiAgICB7CiAgICAgIFNlcmlhbC5wcmludGxuKCJcbuaMiemUruW3sumVv+aMiTXnp5Is5q2j5Zyo5riF56m6572R57uc6L+e5L+d5a2Y5o6l5L+h5oGvLiIpOwogICAgICByZXN0b3JlV2lGaSgpOyAgICAgLy/liKDpmaTkv53lrZjnmoR3aWZp5L+h5oGvCiAgICAgIEVTUC5yZXN0YXJ0KCk7ICAgICAgICAgICAgICAvL+mHjeWQr+WkjeS9jWVzcDMyCiAgICAgIFNlcmlhbC5wcmludGxuKCLlt7Lph43lkK/orr7lpIcuIik7Ly/mnInmnLrkvJror7vliLDov5nph4zlkJfvvJ8KICAgIH0KICB9CiAgCiAgY2hlY2tETlNfSFRUUCgpOyAgICAgICAgICAgICAgICAgIC8v5qOA5rWL5a6i5oi356uvRE5TJkhUVFDor7fmsYLvvIzkuZ/lsLHmmK/mo4Dmn6XphY3nvZHpobXpnaLpgqPpg6jliIYKCiAgY2hlY2tDb25uZWN0KHRydWUpOyAgICAgICAgICAgICAgIC8v5qOA5rWL572R57uc6L+e5o6l54q25oCB77yM5Y+C5pWwdHJ1ZeihqOekuuWmguaenOaWreW8gOmHjeaWsOi/nuaOpQoKCiAKICBkZWxheSgzMCk7IAp9CiA=
+#include "WiFiUser.h"
+ 
+const int resetPin = 0;                    //设置重置按键引脚,用于删除WiFi信息
+int connectTimeOut_s = 10;                 //WiFi连接超时时间，单位秒
+ 
+void setup() 
+{
+  pinMode(resetPin, INPUT_PULLUP);     //按键上拉输入模式(默认高电平输入,按下时下拉接到低电平)
+  Serial.begin(9600);                //波特率
+
+  connectToWiFi(connectTimeOut_s);     //连接wifi，传入的是wifi连接等待时间15s
+}
+ 
+void loop() 
+{
+  if (!digitalRead(resetPin)) //长按5秒(P0)清除网络配置信息
+  {
+    delay(5000);              //哈哈哈哈，这样不准确
+    if (!digitalRead(resetPin)) 
+    {
+      Serial.println("\n按键已长按5秒,正在清空网络连保存接信息.");
+      restoreWiFi();     //删除保存的wifi信息
+      ESP.restart();              //重启复位esp32
+      Serial.println("已重启设备.");//有机会读到这里吗？
+    }
+  }
+  
+  checkDNS_HTTP();                  //检测客户端DNS&HTTP请求，也就是检查配网页面那部分
+
+  checkConnect(true);               //检测网络连接状态，参数true表示如果断开重新连接
+
+
+ 
+  delay(30); 
+}
+ 
