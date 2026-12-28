@@ -1,1 +1,346 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgPFdpRmkuaD4KI2luY2x1ZGUgPFB1YlN1YkNsaWVudC5oPgojaW5jbHVkZSA8QXJkdWlub0pzb24uaD4KI2luY2x1ZGUgPEFyZHVpbm8uaD4KCiNpbmNsdWRlIDxXaXJlLmg+CiNpbmNsdWRlIDxBZGFmcnVpdF9HRlguaD4KI2luY2x1ZGUgPEFkYWZydWl0X1NTRDEzMDYuaD4KCiNpbmNsdWRlIDxBZGFmcnVpdF9TZW5zb3IuaD4KI2luY2x1ZGUgPERIVC5oPgojaW5jbHVkZSA8REhUX1UuaD4KCiNkZWZpbmUgREhUUElOIDQKI2RlZmluZSBESFRUWVBFIERIVDExCiNkZWZpbmUgQURDUElOIDM1CgojZGVmaW5lIEQzIDE0IAojZGVmaW5lIEQ0IDI3IAojZGVmaW5lIEQ1IDI2IAojZGVmaW5lIEQ2IDMzIAojZGVmaW5lIHN3MSAzMgojZGVmaW5lIHN3MiAzOSAKCgpjb25zdCB1bnNpZ25lZCBjaGFyIGhhbnppW11bMzJdID0gICAgICAgICAgLy8g5rip5rm/5bqm5YWJ54Wn5byA5YWz54Gv5rOh5Yid5aeL5YyW5LitCnsKICB7MHgwMCwweDA4LDB4NDMsMHhGQywweDMyLDB4MDgsMHgxMiwweDA4LAogICAgICAweDgzLDB4RjgsMHg2MiwweDA4LDB4MjIsMHgwOCwweDBCLDB4RjgsCiAgICAgIDB4MTAsMHgwMCwweDI3LDB4RkMsMHhFNCwweEE0LDB4MjQsMHhBNCwKICAgICAgMHgyNCwweEE0LDB4MjQsMHhBNCwweDJGLDB4RkUsMHgyMCwweDAwfSwKCiB7MHgwMCwweDA4LDB4NDcsMHhGQywweDM0LDB4MDgsMHgxNCwweDA4LAogICAgICAweDg3LDB4RjgsMHg2NCwweDA4LDB4MjQsMHgwOCwweDBGLDB4RjgsCiAgICAgIDB4MTEsMHgyMCwweDIxLDB4MjAsMHhFOSwweDI0LDB4MjUsMHgyOCwKICAgICAgMHgyMywweDMwLDB4MjEsMHgyNCwweDNGLDB4RkUsMHgyMCwweDAwfSwKCiAgezB4MDEsMHgwMCwweDAwLDB4ODQsMHgzRiwweEZFLDB4MjIsMHgyMCwKICAgICAgMHgyMiwweDI4LDB4M0YsMHhGQywweDIyLDB4MjAsMHgyMywweEUwLAogICAgICAweDIwLDB4MDAsMHgyRiwweEYwLDB4MjIsMHgyMCwweDIxLDB4NDAsCiAgICAgIDB4MjAsMHg4MCwweDQzLDB4NjAsMHg4QywweDFFLDB4MzAsMHgwNH0sCgogIHsgMHgwMSwweDAwLDB4MjEsMHgwOCwweDExLDB4MEMsMHgwOSwweDEwLAogICAgICAweDA5LDB4MjAsMHgwMSwweDA0LDB4RkYsMHhGRSwweDA0LDB4NDAsCiAgICAgIDB4MDQsMHg0MCwweDA0LDB4NDAsMHgwNCwweDQwLDB4MDgsMHg0MCwKICAgICAgMHgwOCwweDQyLDB4MTAsMHg0MiwweDIwLDB4M0UsMHg0MCwweDAwfSwKCnsweDAwLDB4MDQsMHg3RCwweEZFLDB4NDQsMHg0NCwweDQ0LDB4NDQsCiAgICAgIDB4NDQsMHg4NCwweDQ0LDB4OTQsMHg3RCwweDA4LDB4NDQsMHhGQywKICAgICAgMHg0NCwweDg0LDB4NDQsMHg4NCwweDQ0LDB4ODQsMHg3QywweEZDLAogICAgICAweDAwLDB4MDAsMHgyNCwweDg4LDB4NjIsMHg0NiwweDgyLDB4NDJ9LAoKIHsweDAwLDB4MDgsMHg3RiwweEZDLDB4MDgsMHgyMCwweDA4LDB4MjAsCiAgICAgIDB4MDgsMHgyMCwweDA4LDB4MjAsMHgwOCwweDI0LDB4RkYsMHhGRSwKICAgICAgMHgwOCwweDIwLDB4MDgsMHgyMCwweDA4LDB4MjAsMHgwOCwweDIwLAogICAgICAweDEwLDB4MjAsMHgxMCwweDIwLDB4MjAsMHgyMCwweDQwLDB4MjB9LAoKIHsweDEwLDB4MTAsMHgwOCwweDE4LDB4MDQsMHgyMCwweDA0LDB4NDgsCiAgICAgIDB4N0YsMHhGQywweDAxLDB4MDAsMHgwMSwweDAwLDB4MDEsMHgwNCwKICAgICAgMHhGRiwweEZFLDB4MDEsMHgwMCwweDAyLDB4ODAsMHgwMiwweDgwLAogICAgICAweDA0LDB4NDAsMHgwOCwweDMwLDB4MzAsMHgwRSwweEMwLDB4MDR9LAogICAgICAKezB4MTAsMHgwMCwweDEwLDB4MDQsMHgxNywweEZFLDB4MTAsMHgyMCwKICAgICAgMHg1NCwweDIwLDB4NTgsMHgyMCwweDUwLDB4MjAsMHg5MCwweDIwLAogICAgICAweDEwLDB4MjAsMHgxMCwweDIwLDB4MTAsMHgyMCwweDI4LDB4MjAsCiAgICAgIDB4MjQsMHgyMCwweDQ0LDB4MjAsMHg4MCwweEEwLDB4MDAsMHg0MH0sCgp7MHgwMSwweDAwLDB4NDEsMHgwNCwweDMxLDB4RkUsMHgxMiwweDA0LAogICAgICAweDgyLDB4MjQsMHg2NywweEY0LDB4MkEsMHgyNCwweDAyLDB4MjQsCiAgICAgIDB4MEEsMHgyNCwweDEzLDB4RTQsMHhFMiwweDE0LDB4MjIsMHgwOCwKICAgICAgMHgyMiwweDAyLDB4MjIsMHgwMiwweDIxLDB4RkUsMHgyMCwweDAwfSwKCnsweDIwLDB4MDAsMHgxMCwweDAwLDB4MTAsMHgwNCwweDA1LDB4RkUsCiAgICAgIDB4RkMsMHg0NCwweDA4LDB4NDQsMHgxMCwweDQ0LDB4MzQsMHg0NCwKICAgICAgMHg1OCwweDQ0LDB4OTQsMHg0NCwweDEwLDB4NDQsMHgxMCwweDg0LAogICAgICAweDEwLDB4ODQsMHgxMSwweDA0LDB4MTIsMHgyOCwweDE0LDB4MTB9LAoKezB4MTAsMHg0MCwweDEwLDB4NDAsMHgxMCwweDQwLDB4MTAsMHg4MCwKICAgICAgMHhGQywweDg4LDB4MjUsMHgwNCwweDI3LDB4RkUsMHgyNCwweDAyLAogICAgICAweDI0LDB4MDQsMHg0OSwweEZFLDB4MjksMHgwNCwweDExLDB4MDQsCiAgICAgIDB4MjksMHgwNCwweDQ1LDB4MDQsMHg4NSwweEZDLDB4MDEsMHgwNH0sCgp7MHgwOCwweDgwLDB4MDgsMHg4MCwweDA4LDB4ODAsMHgxMCwweDg4LAogICAgICAweDEwLDB4OTgsMHgzMCwweEEwLDB4NTAsMHhDMCwweDkwLDB4ODAsCiAgICAgIDB4MTEsMHg4MCwweDEyLDB4ODAsMHgxNCwweDgwLDB4MTAsMHg4MCwKICAgICAgMHgxMCwweDgyLDB4MTAsMHg4MiwweDEwLDB4N0UsMHgxMCwweDAwfSwKCnsweDAxLDB4MDAsMHgwMSwweDAwLDB4MDEsMHgwNCwweDdGLDB4RkUsCiAgICAgIDB4NDEsMHgwNCwweDQxLDB4MDQsMHg0MSwweDA0LDB4NDEsMHgwNCwKICAgICAgMHg3RiwweEZDLDB4NDEsMHgwNCwweDAxLDB4MDAsMHgwMSwweDAwLAogICAgICAweDAxLDB4MDAsMHgwMSwweDAwLDB4MDEsMHgwMCwweDAxLDB4MDB9Cn07CmZsb2F0IHRlbXAgPSAwLjAgOyAKZmxvYXQgaHVtaSA9IDAuMCA7IAp1bnNpZ25lZCBpbnQgbGlnaHQgPSAwIDsgCnVuc2lnbmVkIGludCBsZWRfc3RhdCA9IDAgOyAKREhUX1VuaWZpZWQgZGh0KERIVFBJTixESFRUWVBFKTsgCkFkYWZydWl0X1NTRDEzMDYgb2xlZCgxMjgsNjQsJldpcmUpOwp2b2lkIGluaXRfaW8oKQp7CiAgcGluTW9kZShEMyxPVVRQVVQpOwogIHBpbk1vZGUoRDQsT1VUUFVUKTsKICBwaW5Nb2RlKEQ1LE9VVFBVVCk7CiAgcGluTW9kZShENixPVVRQVVQpOwogIHBpbk1vZGUoMTIsT1VUUFVUKTsKICBwaW5Nb2RlKHN3MSxJTlBVVF9QVUxMVVApOwogIHBpbk1vZGUoc3cyLElOUFVUX1BVTExVUCk7Cgp9CnZvaWQgaW5pdF9vbGVkKCkKewogIFdpcmUuYmVnaW4oMjEsMjIsMTAwMDAwKTsgICAgICAgICAgICAgIC8v5Yid5aeL5YyWSUlDCiAgb2xlZC5iZWdpbihTU0QxMzA2X1NXSVRDSENBUFZDQywweDNDKTsgLy/liJ3lp4vljJZPTEVECiAgb2xlZC5jbGVhckRpc3BsYXkoKTsgICAgICAgICAgICAgICAgICAgLy/muIXnqbrmmL7npLrlhoXlrZgKICBvbGVkLnNldFRleHRDb2xvcihTU0QxMzA2X1dISVRFKTsgICAgICAvL+iuvue9ruaYvuekuuminOiJsgogIG9sZWQuc2V0VGV4dFNpemUoMyk7ICAgICAgICAgICAgICAgICAgIC8v5a2X5L2T77yaIDHvvJo2eDggMjoxMngxNiAzOjE4eDI0CiAgb2xlZC5kcmF3Qml0bWFwKDE2LDMyLGhhbnppWzldLDE2LDE2LDEpOwogIG9sZWQuZHJhd0JpdG1hcCgzMiwzMixoYW56aVsxMF0sMTYsMTYsMSk7CiAgb2xlZC5kcmF3Qml0bWFwKDQ4LDMyLGhhbnppWzExXSwxNiwxNiwxKTsKICBvbGVkLmRyYXdCaXRtYXAoNjQsMzIsaGFuemlbMTJdLDE2LDE2LDEpOwogIG9sZWQuZGlzcGxheSgpOwp9CnZvaWQgZ2V0X3NlcnNvcl9kYXRhKCkKewogIHNlbnNvcnNfZXZlbnRfdCBldmVudCA7IAogIGRodC50ZW1wZXJhdHVyZSgpLmdldEV2ZW50KCZldmVudCk7CiAgdGVtcCA9IGV2ZW50LnRlbXBlcmF0dXJlOwogIGRodC5odW1pZGl0eSgpLmdldEV2ZW50KCZldmVudCk7IAogIGh1bWkgPSBldmVudC5yZWxhdGl2ZV9odW1pZGl0eTsKICBsaWdodCA9IGFuYWxvZ1JlYWQoQURDUElOKTsgCiAgCn0KY29uc3QgY2hhciAqd2lmaV9OYW1lID0gIllPVVJfV0lGSV9TU0lEIjsgCmNvbnN0IGNoYXIgKndpZmlfcGFzc3dvcmQgPSAiWU9VUl9XSUZJX1BBU1NXT1JEIjsgCgp2b2lkIGNvbm5lY3Rfd2lmaSgpCnsKICBXaUZpLm1vZGUoV0lGSV9TVEEpOwogIFdpRmkuc2V0QXV0b1JlY29ubmVjdCh0cnVlKTsKCiAgV2lGaS5iZWdpbih3aWZpX05hbWUgLHdpZmlfcGFzc3dvcmQpIDsgCiAgd2hpbGUoIVdpRmkuaXNDb25uZWN0ZWQoKSkKICB7CiAgICBkaWdpdGFsV3JpdGUoRDYsIWRpZ2l0YWxSZWFkKEQ2KSk7CiAgICBkZWxheSgyMDApOwogICAgU2VyaWFsLnByaW50KCIuIik7CiAgfQogIGRpZ2l0YWxXcml0ZShENixISUdIKTsKICBTZXJpYWwucHJpbnRsbigiV2lGaei/nuaOpeaIkOWKnyEiKTsKfQoKY29uc3QgY2hhciAqbXF0dF9zZXJ2ZXJfYWRkcmVzcyA9ICJtcXR0Lm5sZWNsb3VkLmNvbSI7IApjb25zdCBpbnQgbXF0dF9zZXJ2ZXJfcG9ydCA9IDE4ODM7IApjb25zdCBjaGFyICptcXR0X2NsaWVudElEID0gIllPVVJfREVWSUNFX0lEIjsgCmNvbnN0IGNoYXIgKm1xdHRfdXNlcl9uYW1lID0gIllPVVJfQ0xPVURfVVNFUl9JRCI7IApjb25zdCBjaGFyICptcXR0X3VzZXJfcGFzc3dvcmQgPSAiWU9VUl9NUVRUX1BBU1NXT1JEIjsgCmNvbnN0IGNoYXIgKm1xdHRfUHViVG9waWMgPSAiL3N5cy9ZT1VSX0NMT1VEX1VTRVJfSUQvWU9VUl9ERVZJQ0VfSUQvc2Vuc29yL2RhdGFzIjsKY29uc3QgY2hhciAqbXF0dF9TdWJUb3BpYyA9ICIvc3lzL1lPVVJfQ0xPVURfVVNFUl9JRC9ZT1VSX0RFVklDRV9JRC9zZW5zb3IvY21kcmVxIjsKCldpRmlDbGllbnQgRXNwMzJUY3BDbGllbnQgOyAKUHViU3ViQ2xpZW50IG1xdHQoRXNwMzJUY3BDbGllbnQpIDsKSnNvbkRvY3VtZW50IGRvYyA7IAp2b2lkIG1xdHRfcHVibGlzaF9wYXlsb2FkKCkKewogU3RyaW5nIHB1Ymxpc2hfUGF5bG9hZCA9ICJ7XCJkYXRhdHlwZVwiOjEsXCJkYXRhc1wiOntcImxpZ2h0XCI6MCxcInRlbXBcIjowLFwiaHVtaVwiOjAsXCJsZWRfZDNcIjowfSxcIm1zZ2lkXCI6MTIzfSI7CgogZGlnaXRhbFdyaXRlKEQ0LE9VVFBVVCk7CiBkZXNlcmlhbGl6ZUpzb24oZG9jLHB1Ymxpc2hfUGF5bG9hZCk7CgogZG9jWyJkYXRhcyJdWyJsaWdodCJdID0gbGlnaHQgOyAKIGRvY1siZGF0YXMiXVsidGVtcCJdID0gdGVtcCA7IAogZG9jWyJkYXRhcyJdWyJodW1pIl0gPSBodW1pIDsgCiBkb2NbImRhdGFzIl1bImxlZF9kMyJdID0gbGVkX3N0YXQgOyAKCiAgcHVibGlzaF9QYXlsb2FkLmNsZWFyKCk7CiAgc2VyaWFsaXplSnNvbihkb2MscHVibGlzaF9QYXlsb2FkKTsKICBTZXJpYWwucHJpbnRsbihwdWJsaXNoX1BheWxvYWQpIDsKICBtcXR0LnB1Ymxpc2gobXF0dF9QdWJUb3BpYyxwdWJsaXNoX1BheWxvYWQuY19zdHIoKSk7CiAgZGlnaXRhbFdyaXRlKEQ0LExPVyk7Cn0Kdm9pZCBtcXR0X3JlY3ZfY2FsbGJhY2soY2hhciAqdG9waWMsIHVpbnQ4X3QgKnBheWxvYWQsIHVuc2lnbmVkIGludCBsZW5ndGgpCnsKICBkZXNlcmlhbGl6ZUpzb24oZG9jLHBheWxvYWQpOyAKCgogIGlmKGRvY1siYXBpdGFnIl0gPT0gImxlZF9kMyIpICAgICAgICAgICAgICAKICB7CiAgICBpZiAoZG9jWyJkYXRhIl0gPT0gMSkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgIHsKICAgICAgZGlnaXRhbFdyaXRlKEQzLCBISUdIKTsgICAgIAogICAgICBkaWdpdGFsV3JpdGUoMTIsIEhJR0gpOyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvL+abtOaWsOeBr+WFieW9k+WJjeeahOeKtuaAgeS4uu+8mueCueS6rgogICAgICBkZWxheSgxMDApOwogICAgICBkaWdpdGFsV3JpdGUoMTIsTE9XICk7ICAKICAgICAgU2VyaWFsLnByaW50bG4oIuS6keW5s+WPsOi/nOeoi+aOp+WItjrlvIDnga8iKTsKICAgICAgbGVkX3N0YXQgPTEgIDsgCiAgICB9CiAgICBlbHNlIGlmIChkb2NbImRhdGEiXSA9PSAwKSAgICAgICAgICAgICAgIAogICAgewogICAgICBkaWdpdGFsV3JpdGUoRDMsIExPVyk7ICAgCiAgICAgIGRpZ2l0YWxXcml0ZSgxMiwgTE9XKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8v5pu05paw54Gv5YWJ5b2T5YmN55qE54q25oCB5Li677ya54aE54GtCiAgICAgIFNlcmlhbC5wcmludGxuKCLkupHlubPlj7Dov5znqIvmjqfliLY65YWz54GvIik7CiAgICAgIGxlZF9zdGF0ID0gIDAgOyAKICAgIH0KICB9CiAgU2VyaWFsLnByaW50KCIyMjIiKTsKfQp2b2lkIG1xdHRfc3Vic2NyaWJlX3RvcGljKCkKewogIG1xdHQuc2V0Q2FsbGJhY2sobXF0dF9yZWN2X2NhbGxiYWNrKTsKICBpZihtcXR0LnN1YnNjcmliZShtcXR0X1N1YlRvcGljKSA9PSB0cnVlKQogIHsKICAgIFNlcmlhbC5wcmludGxuKCLorqLpmIXkuLvpopjmiJDlip8hIik7CiAgfQogIGVsc2UKICB7CiAgICBTZXJpYWwucHJpbnRsbigi6K6i6ZiF5Li76aKY5aSx6LSlISIpOwogIH0KCn0Kdm9pZCBtcXR0X2Nvbm5lY3RfaW90X2Nsb3VkKCkKewogIG1xdHQuc2V0U2VydmVyKG1xdHRfc2VydmVyX2FkZHJlc3MsbXF0dF9zZXJ2ZXJfcG9ydCk7CiAgaWYoIW1xdHQuY29ubmVjdGVkKCkpCiAgewogICAgU2VyaWFsLnByaW50bG4oIuato+WcqOi/nuaOpU1RVFTmnI3liqHlmagiKTsKICAgIGlmKG1xdHQuY29ubmVjdChtcXR0X2NsaWVudElELG1xdHRfdXNlcl9uYW1lLG1xdHRfdXNlcl9wYXNzd29yZCkgPT0gZmFsc2UpCiAgICB7CiAgICAgIGRpZ2l0YWxXcml0ZShENSxMT1cpOwogICAgICBTZXJpYWwucHJpbnRsbigi6K6+5aSH6L+e5o6lTVFUVOacjeWKoeWZqOWksei0pSEiKTsKICAgICAgcmV0dXJuIDsgCiAgICB9CiAgICBlbHNlCiAgICB7CiAgICAgIG1xdHRfc3Vic2NyaWJlX3RvcGljKCk7CiAgICB9CiAgICAKCiAgfQogIGRpZ2l0YWxXcml0ZShENSxISUdIKTsKICBTZXJpYWwucHJpbnRsbigi6K6+5aSH6L+e5o6lTVFUVOacjeWKoeWZqOaIkOWKnyEiKTsKfQp2b2lkIG1xdHRfZGlzY29ubmVjdF9pb3RfY2xvdWQoKQp7CiAgbXF0dC5kaXNjb25uZWN0KCk7CiAgZGlnaXRhbFdyaXRlKEQ1LExPVyk7CiAgU2VyaWFsLnByaW50bG4oIuiuvuWkh+aWreW8gG1xdHTmnI3liqHlmagiKTsKfQp2b2lkIHNjYW5fa2V5KCkKewogIGlmIChkaWdpdGFsUmVhZChzdzEpPT0gTE9XKQogIHsKICAgIGRlbGF5KDIpOwogICAgaWYoZGlnaXRhbFJlYWQoc3cxKSA9PSBMT1cpCiAgICB7CiAgICAgIGlmKGxlZF9zdGF0ID09IDEgKQogICAgICB7CiAgICAgICAgZGlnaXRhbFdyaXRlKEQzLExPVyk7CiAgICAgICAgZGlnaXRhbFdyaXRlKDEyLExPVyk7CiAgICAgICAgbGVkX3N0YXQgPSAwIDsgCiAgICAgIH0KICAgICAgZWxzZQogICAgICB7CiAgICAgICAgZGlnaXRhbFdyaXRlKEQzLEhJR0gpOwogICAgICAgIGRpZ2l0YWxXcml0ZSgxMixISUdIKTsKICAgICAgICBsZWRfc3RhdCA9IDEgOyAKICAgICAgfQogICAgICB3aGlsZShkaWdpdGFsUmVhZChzdzEpID09IExPVyk7CiAgICB9CiAgfQogIGlmKGRpZ2l0YWxSZWFkKHN3MikgPT0gTE9XKQogIHsKICAgIGRlbGF5KDIpOwogICAgaWYoZGlnaXRhbFJlYWQoc3cyKSA9PSBMT1cpIAogICAgewogICAgICBpZihtcXR0LmNvbm5lY3RlZCgpKQogICAgICB7CiAgICAgICAgbXF0dF9kaXNjb25uZWN0X2lvdF9jbG91ZCgpOwogICAgICB9CiAgICAgIGVsc2UKICAgICAgewogICAgICAgIG1xdHRfY29ubmVjdF9pb3RfY2xvdWQoKTsKICAgICAgfQogICAgICB3aGlsZShkaWdpdGFsUmVhZChzdzIpID09IExPVykgOyAKICAgIH0KICB9Cgp9CgoKCnZvaWQgc2V0dXAoKSB7CiAgU2VyaWFsLmJlZ2luKDExNTIwMCk7CiAgZGh0LmJlZ2luKCk7CiAgaW5pdF9vbGVkKCk7CiAgaW5pdF9pbygpOwogIGNvbm5lY3Rfd2lmaSgpOwogIG1xdHRfY29ubmVjdF9pb3RfY2xvdWQoKTsKCn0Kdm9pZCBvbGVkX3Vwc2Vuc29yZGF0YSgpCnsKICBvbGVkLnNldFRleHRTaXplKDIpOyAgICAKICBvbGVkLmNsZWFyRGlzcGxheSgpOyAgCiAgb2xlZC5kcmF3Qml0bWFwKDAsMCxoYW56aVswXSwxNiwxNiwxKTsKICBvbGVkLmRyYXdCaXRtYXAoMzIsMCxoYW56aVsyXSwxNiwxNiwxKTsKICBvbGVkLmRyYXdCaXRtYXAoMCwxNixoYW56aVsxXSwxNiwxNiwxKTsKICBvbGVkLmRyYXdCaXRtYXAoMzIsMTYsaGFuemlbMl0sMTYsMTYsMSk7CiAgb2xlZC5kcmF3Qml0bWFwKDAsMzIsaGFuemlbM10sMTYsMTYsMSk7CiAgb2xlZC5kcmF3Qml0bWFwKDMyLDMyLGhhbnppWzRdLDE2LDE2LDEpOwogIG9sZWQuZHJhd0JpdG1hcCgwLDQ4LGhhbnppWzVdLDE2LDE2LDEpOwogIG9sZWQuZHJhd0JpdG1hcCgzMiw0OCxoYW56aVs2XSwxNiwxNiwxKTsKCiAgb2xlZC5zZXRDdXJzb3IoNDgsMCk7CiAgb2xlZC5wcmludGYoIjolLjFmIix0ZW1wKTsKICBvbGVkLnNldEN1cnNvcig0OCwxNik7CiAgb2xlZC5wcmludGYoIjolLjFmIixodW1pKTsKICBvbGVkLnNldEN1cnNvcig0OCwzMik7CiAgb2xlZC5wcmludGYoIjolZCIsbGlnaHQpOwogIG9sZWQuc2V0Q3Vyc29yKDQ4LDQ4KTsKICBvbGVkLnByaW50ZigiOiVkIixsZWRfc3RhdCk7CiAgb2xlZC5kaXNwbGF5KCk7Cn0KdW5zaWduZWQgaW50IGNvdW50ID0gMCA7IAp2b2lkIGxvb3AoKSB7CiAgc2Nhbl9rZXkoKTsKICBpZihtcXR0LmNvbm5lY3RlZCgpKQogIHsKICAgIG1xdHQubG9vcCgpOwogICAgZGVsYXkoNSk7CiAgICBjb3VudCArKyA7IAogICAgaWYoY291bnQgID09IDYwMCkKICAgIHsKICAgICAgZ2V0X3NlcnNvcl9kYXRhKCk7CiAgICAgIG1xdHRfcHVibGlzaF9wYXlsb2FkKCk7CiAgICAgIG9sZWRfdXBzZW5zb3JkYXRhKCk7CiAgICAgIGNvdW50ID0gMCA7IAoKICAgIH0KICB9Cn0KCgoKIAoK
+#include <Arduino.h>
+#include <WiFi.h>
+#include <PubSubClient.h>
+#include <ArduinoJson.h>
+#include <Arduino.h>
+
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+
+#include <Adafruit_Sensor.h>
+#include <DHT.h>
+#include <DHT_U.h>
+
+#define DHTPIN 4
+#define DHTTYPE DHT11
+#define ADCPIN 35
+
+#define D3 14 
+#define D4 27 
+#define D5 26 
+#define D6 33 
+#define sw1 32
+#define sw2 39 
+
+
+const unsigned char hanzi[][32] =          // 温湿度光照开关灯泡初始化中
+{
+  {0x00,0x08,0x43,0xFC,0x32,0x08,0x12,0x08,
+      0x83,0xF8,0x62,0x08,0x22,0x08,0x0B,0xF8,
+      0x10,0x00,0x27,0xFC,0xE4,0xA4,0x24,0xA4,
+      0x24,0xA4,0x24,0xA4,0x2F,0xFE,0x20,0x00},
+
+ {0x00,0x08,0x47,0xFC,0x34,0x08,0x14,0x08,
+      0x87,0xF8,0x64,0x08,0x24,0x08,0x0F,0xF8,
+      0x11,0x20,0x21,0x20,0xE9,0x24,0x25,0x28,
+      0x23,0x30,0x21,0x24,0x3F,0xFE,0x20,0x00},
+
+  {0x01,0x00,0x00,0x84,0x3F,0xFE,0x22,0x20,
+      0x22,0x28,0x3F,0xFC,0x22,0x20,0x23,0xE0,
+      0x20,0x00,0x2F,0xF0,0x22,0x20,0x21,0x40,
+      0x20,0x80,0x43,0x60,0x8C,0x1E,0x30,0x04},
+
+  { 0x01,0x00,0x21,0x08,0x11,0x0C,0x09,0x10,
+      0x09,0x20,0x01,0x04,0xFF,0xFE,0x04,0x40,
+      0x04,0x40,0x04,0x40,0x04,0x40,0x08,0x40,
+      0x08,0x42,0x10,0x42,0x20,0x3E,0x40,0x00},
+
+{0x00,0x04,0x7D,0xFE,0x44,0x44,0x44,0x44,
+      0x44,0x84,0x44,0x94,0x7D,0x08,0x44,0xFC,
+      0x44,0x84,0x44,0x84,0x44,0x84,0x7C,0xFC,
+      0x00,0x00,0x24,0x88,0x62,0x46,0x82,0x42},
+
+ {0x00,0x08,0x7F,0xFC,0x08,0x20,0x08,0x20,
+      0x08,0x20,0x08,0x20,0x08,0x24,0xFF,0xFE,
+      0x08,0x20,0x08,0x20,0x08,0x20,0x08,0x20,
+      0x10,0x20,0x10,0x20,0x20,0x20,0x40,0x20},
+
+ {0x10,0x10,0x08,0x18,0x04,0x20,0x04,0x48,
+      0x7F,0xFC,0x01,0x00,0x01,0x00,0x01,0x04,
+      0xFF,0xFE,0x01,0x00,0x02,0x80,0x02,0x80,
+      0x04,0x40,0x08,0x30,0x30,0x0E,0xC0,0x04},
+      
+{0x10,0x00,0x10,0x04,0x17,0xFE,0x10,0x20,
+      0x54,0x20,0x58,0x20,0x50,0x20,0x90,0x20,
+      0x10,0x20,0x10,0x20,0x10,0x20,0x28,0x20,
+      0x24,0x20,0x44,0x20,0x80,0xA0,0x00,0x40},
+
+{0x01,0x00,0x41,0x04,0x31,0xFE,0x12,0x04,
+      0x82,0x24,0x67,0xF4,0x2A,0x24,0x02,0x24,
+      0x0A,0x24,0x13,0xE4,0xE2,0x14,0x22,0x08,
+      0x22,0x02,0x22,0x02,0x21,0xFE,0x20,0x00},
+
+{0x20,0x00,0x10,0x00,0x10,0x04,0x05,0xFE,
+      0xFC,0x44,0x08,0x44,0x10,0x44,0x34,0x44,
+      0x58,0x44,0x94,0x44,0x10,0x44,0x10,0x84,
+      0x10,0x84,0x11,0x04,0x12,0x28,0x14,0x10},
+
+{0x10,0x40,0x10,0x40,0x10,0x40,0x10,0x80,
+      0xFC,0x88,0x25,0x04,0x27,0xFE,0x24,0x02,
+      0x24,0x04,0x49,0xFE,0x29,0x04,0x11,0x04,
+      0x29,0x04,0x45,0x04,0x85,0xFC,0x01,0x04},
+
+{0x08,0x80,0x08,0x80,0x08,0x80,0x10,0x88,
+      0x10,0x98,0x30,0xA0,0x50,0xC0,0x90,0x80,
+      0x11,0x80,0x12,0x80,0x14,0x80,0x10,0x80,
+      0x10,0x82,0x10,0x82,0x10,0x7E,0x10,0x00},
+
+{0x01,0x00,0x01,0x00,0x01,0x04,0x7F,0xFE,
+      0x41,0x04,0x41,0x04,0x41,0x04,0x41,0x04,
+      0x7F,0xFC,0x41,0x04,0x01,0x00,0x01,0x00,
+      0x01,0x00,0x01,0x00,0x01,0x00,0x01,0x00}
+};
+float temp = 0.0 ; 
+float humi = 0.0 ; 
+unsigned int light = 0 ; 
+unsigned int led_stat = 0 ; 
+DHT_Unified dht(DHTPIN,DHTTYPE); 
+Adafruit_SSD1306 oled(128,64,&Wire);
+void init_io()
+{
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+  pinMode(12,OUTPUT);
+  pinMode(sw1,INPUT_PULLUP);
+  pinMode(sw2,INPUT_PULLUP);
+
+}
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(3);                   //字体： 1：6x8 2:12x16 3:18x24
+  oled.drawBitmap(16,32,hanzi[9],16,16,1);
+  oled.drawBitmap(32,32,hanzi[10],16,16,1);
+  oled.drawBitmap(48,32,hanzi[11],16,16,1);
+  oled.drawBitmap(64,32,hanzi[12],16,16,1);
+  oled.display();
+}
+void get_sersor_data()
+{
+  sensors_event_t event ; 
+  dht.temperature().getEvent(&event);
+  temp = event.temperature;
+  dht.humidity().getEvent(&event); 
+  humi = event.relative_humidity;
+  light = analogRead(ADCPIN); 
+  
+}
+const char *wifi_Name = "YOUR_WIFI_SSID"; 
+const char *wifi_password = "YOUR_WIFI_PASSWORD"; 
+
+void connect_wifi()
+{
+  WiFi.mode(WIFI_STA);
+  WiFi.setAutoReconnect(true);
+
+  WiFi.begin(wifi_Name ,wifi_password) ; 
+  while(!WiFi.isConnected())
+  {
+    digitalWrite(D6,!digitalRead(D6));
+    delay(200);
+    Serial.print(".");
+  }
+  digitalWrite(D6,HIGH);
+  Serial.println("WiFi连接成功!");
+}
+
+const char *mqtt_server_address = "mqtt.nlecloud.com"; 
+const int mqtt_server_port = 1883; 
+const char *mqtt_clientID = "YOUR_DEVICE_ID"; 
+const char *mqtt_user_name = "YOUR_CLOUD_USER_ID"; 
+const char *mqtt_user_password = "YOUR_MQTT_PASSWORD"; 
+const char *mqtt_PubTopic = "/sys/YOUR_CLOUD_USER_ID/YOUR_DEVICE_ID/sensor/datas";
+const char *mqtt_SubTopic = "/sys/YOUR_CLOUD_USER_ID/YOUR_DEVICE_ID/sensor/cmdreq";
+
+WiFiClient Esp32TcpClient ; 
+PubSubClient mqtt(Esp32TcpClient) ;
+JsonDocument doc ; 
+void mqtt_publish_payload()
+{
+ String publish_Payload = "{\"datatype\":1,\"datas\":{\"light\":0,\"temp\":0,\"humi\":0,\"led_d3\":0},\"msgid\":123}";
+
+ digitalWrite(D4,OUTPUT);
+ deserializeJson(doc,publish_Payload);
+
+ doc["datas"]["light"] = light ; 
+ doc["datas"]["temp"] = temp ; 
+ doc["datas"]["humi"] = humi ; 
+ doc["datas"]["led_d3"] = led_stat ; 
+
+  publish_Payload.clear();
+  serializeJson(doc,publish_Payload);
+  Serial.println(publish_Payload) ;
+  mqtt.publish(mqtt_PubTopic,publish_Payload.c_str());
+  digitalWrite(D4,LOW);
+}
+void mqtt_recv_callback(char *topic, uint8_t *payload, unsigned int length)
+{
+  deserializeJson(doc,payload); 
+
+
+  if(doc["apitag"] == "led_d3")              
+  {
+    if (doc["data"] == 1)                                 
+    {
+      digitalWrite(D3, HIGH);     
+      digitalWrite(12, HIGH);                                  //更新灯光当前的状态为：点亮
+      delay(100);
+      digitalWrite(12,LOW );  
+      Serial.println("云平台远程控制:开灯");
+      led_stat =1  ; 
+    }
+    else if (doc["data"] == 0)               
+    {
+      digitalWrite(D3, LOW);   
+      digitalWrite(12, LOW);                                      //更新灯光当前的状态为：熄灭
+      Serial.println("云平台远程控制:关灯");
+      led_stat =  0 ; 
+    }
+  }
+  Serial.print("222");
+}
+void mqtt_subscribe_topic()
+{
+  mqtt.setCallback(mqtt_recv_callback);
+  if(mqtt.subscribe(mqtt_SubTopic) == true)
+  {
+    Serial.println("订阅主题成功!");
+  }
+  else
+  {
+    Serial.println("订阅主题失败!");
+  }
+
+}
+void mqtt_connect_iot_cloud()
+{
+  mqtt.setServer(mqtt_server_address,mqtt_server_port);
+  if(!mqtt.connected())
+  {
+    Serial.println("正在连接MQTT服务器");
+    if(mqtt.connect(mqtt_clientID,mqtt_user_name,mqtt_user_password) == false)
+    {
+      digitalWrite(D5,LOW);
+      Serial.println("设备连接MQTT服务器失败!");
+      return ; 
+    }
+    else
+    {
+      mqtt_subscribe_topic();
+    }
+    
+
+  }
+  digitalWrite(D5,HIGH);
+  Serial.println("设备连接MQTT服务器成功!");
+}
+void mqtt_disconnect_iot_cloud()
+{
+  mqtt.disconnect();
+  digitalWrite(D5,LOW);
+  Serial.println("设备断开mqtt服务器");
+}
+void scan_key()
+{
+  if (digitalRead(sw1)== LOW)
+  {
+    delay(2);
+    if(digitalRead(sw1) == LOW)
+    {
+      if(led_stat == 1 )
+      {
+        digitalWrite(D3,LOW);
+        digitalWrite(12,LOW);
+        led_stat = 0 ; 
+      }
+      else
+      {
+        digitalWrite(D3,HIGH);
+        digitalWrite(12,HIGH);
+        led_stat = 1 ; 
+      }
+      while(digitalRead(sw1) == LOW);
+    }
+  }
+  if(digitalRead(sw2) == LOW)
+  {
+    delay(2);
+    if(digitalRead(sw2) == LOW) 
+    {
+      if(mqtt.connected())
+      {
+        mqtt_disconnect_iot_cloud();
+      }
+      else
+      {
+        mqtt_connect_iot_cloud();
+      }
+      while(digitalRead(sw2) == LOW) ; 
+    }
+  }
+
+}
+
+
+
+void setup() {
+  Serial.begin(115200);
+  dht.begin();
+  init_oled();
+  init_io();
+  connect_wifi();
+  mqtt_connect_iot_cloud();
+
+}
+void oled_upsensordata()
+{
+  oled.setTextSize(2);    
+  oled.clearDisplay();  
+  oled.drawBitmap(0,0,hanzi[0],16,16,1);
+  oled.drawBitmap(32,0,hanzi[2],16,16,1);
+  oled.drawBitmap(0,16,hanzi[1],16,16,1);
+  oled.drawBitmap(32,16,hanzi[2],16,16,1);
+  oled.drawBitmap(0,32,hanzi[3],16,16,1);
+  oled.drawBitmap(32,32,hanzi[4],16,16,1);
+  oled.drawBitmap(0,48,hanzi[5],16,16,1);
+  oled.drawBitmap(32,48,hanzi[6],16,16,1);
+
+  oled.setCursor(48,0);
+  oled.printf(":%.1f",temp);
+  oled.setCursor(48,16);
+  oled.printf(":%.1f",humi);
+  oled.setCursor(48,32);
+  oled.printf(":%d",light);
+  oled.setCursor(48,48);
+  oled.printf(":%d",led_stat);
+  oled.display();
+}
+unsigned int count = 0 ; 
+void loop() {
+  scan_key();
+  if(mqtt.connected())
+  {
+    mqtt.loop();
+    delay(5);
+    count ++ ; 
+    if(count  == 600)
+    {
+      get_sersor_data();
+      mqtt_publish_payload();
+      oled_upsensordata();
+      count = 0 ; 
+
+    }
+  }
+}
+
+
+
+ 
+
