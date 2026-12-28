@@ -1,1 +1,44 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KCgojZGVmaW5lIEQzICAxNCAgCiNkZWZpbmUgRDQgIDI3IAojZGVmaW5lIEQ1ICAyNgojZGVmaW5lIEQ2ICAzMyAKI2RlZmluZSBzdzEgMzIKI2RlZmluZSBzdzIgMzkKdm9pZCBpbml0X0lPKCkKewogIHBpbk1vZGUoRDMsT1VUUFVUKTsKICBwaW5Nb2RlKEQ0LE9VVFBVVCk7CiAgcGluTW9kZShENSxPVVRQVVQpOwogIHBpbk1vZGUoRDYsT1VUUFVUKTsKCiAgcGluTW9kZShzdzEsSU5QVVRfUFVMTFVQKTsKICBwaW5Nb2RlKHN3MixJTlBVVF9QVUxMVVApOwp9Cgp2b2lkIHNldHVwKCkgewogIGluaXRfSU8oKTsKfQp2b2lkIHNjYW5fa2V5KCkKewogIGlmKGRpZ2l0YWxSZWFkKHN3MSkgPT0gTE9XKQogIHsKICAgIGRlbGF5KDIpOwogICAgaWYoZGlnaXRhbFJlYWQoc3cxKSA9PSBMT1cpCiAgICBkaWdpdGFsV3JpdGUoRDMsIWRpZ2l0YWxSZWFkKEQzKSk7CiAgICB3aGlsZShkaWdpdGFsUmVhZChzdzEpID09IExPVyk7CiAgfQogICAgaWYoZGlnaXRhbFJlYWQoc3cyKSA9PSBMT1cpCiAgewogICAgZGVsYXkoMik7CiAgICBpZihkaWdpdGFsUmVhZChzdzIpID09IExPVykKICAgIGRpZ2l0YWxXcml0ZShENCwhZGlnaXRhbFJlYWQoRDQpKTsKICAgIHdoaWxlKGRpZ2l0YWxSZWFkKHN3MikgPT0gTE9XKTsKICB9Cn0KCnZvaWQgbG9vcCgpIHsKICBzY2FuX2tleSgpOwp9Cg==
+#include <Arduino.h>
+
+
+#define D3  14  
+#define D4  27 
+#define D5  26
+#define D6  33 
+#define sw1 32
+#define sw2 39
+void init_IO()
+{
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+
+  pinMode(sw1,INPUT_PULLUP);
+  pinMode(sw2,INPUT_PULLUP);
+}
+
+void setup() {
+  init_IO();
+}
+void scan_key()
+{
+  if(digitalRead(sw1) == LOW)
+  {
+    delay(2);
+    if(digitalRead(sw1) == LOW)
+    digitalWrite(D3,!digitalRead(D3));
+    while(digitalRead(sw1) == LOW);
+  }
+    if(digitalRead(sw2) == LOW)
+  {
+    delay(2);
+    if(digitalRead(sw2) == LOW)
+    digitalWrite(D4,!digitalRead(D4));
+    while(digitalRead(sw2) == LOW);
+  }
+}
+
+void loop() {
+  scan_key();
+}
