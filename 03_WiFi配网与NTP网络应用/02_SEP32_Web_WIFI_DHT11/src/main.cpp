@@ -1,1 +1,76 @@
-I2luY2x1ZGUgIldpRmlVc2VyLmgiCiNpbmNsdWRlIDxBZGFmcnVpdF9HRlguaD4KI2luY2x1ZGUgPEFkYWZydWl0X1NTRDEzMDYuaD4KI2luY2x1ZGUgPHN0cmluZz4KY29uc3QgaW50IHJlc2V0UGluID0gMzI7ICAgICAgICAgICAgICAgICAgICAvL+iuvue9rumHjee9ruaMiemUruW8leiEmiznlKjkuo7liKDpmaRXaUZp5L+h5oGvCmludCBjb25uZWN0VGltZU91dF9zID0gMTA7ICAgICAgICAgICAgICAgICAvL1dpRmnov57mjqXotoXml7bml7bpl7TvvIzljZXkvY3np5IKQWRhZnJ1aXRfU1NEMTMwNiBvbGVkKDEyOCw2NCwmV2lyZSk7CmNvbnN0IGNoYXIgKm50cFNlcnZlciA9ICJwb29sLm50cC5vcmciOwpjb25zdCBsb25nIGdtdE9mZnNldF9zZWMgPSA4ICogMzYwMDsKY29uc3QgaW50IGRheWxpZ2h0T2Zmc2V0X3NlYyA9IDA7CnZvaWQgaW5pdF9vbGVkKCkKewogIFdpcmUuYmVnaW4oMjEsMjIsMTAwMDAwKTsgICAgICAgICAgICAgIC8v5Yid5aeL5YyWSUlDCiAgb2xlZC5iZWdpbihTU0QxMzA2X1NXSVRDSENBUFZDQywweDNDKTsgLy/liJ3lp4vljJZPTEVECiAgb2xlZC5jbGVhckRpc3BsYXkoKTsgICAgICAgICAgICAgICAgICAgLy/muIXnqbrmmL7npLrlhoXlrZgKICBvbGVkLnNldFRleHRDb2xvcihTU0QxMzA2X1dISVRFKTsgICAgICAvL+iuvue9ruaYvuekuuminOiJsgogIG9sZWQuc2V0VGV4dFNpemUoMyk7ICAgICAgICAgICAgICAgICAgIC8v5a2X5L2T77yaIDHvvJo2eDggMjoxMngxNiAzOjE4eDI0Cn0Kdm9pZCBwcmludExvY2FsdGltZSgpCnsKICBjb25maWdUaW1lKGdtdE9mZnNldF9zZWMsZGF5bGlnaHRPZmZzZXRfc2VjLG50cFNlcnZlcik7CiAgc3RydWN0IHRtIHRpbWVpbmZvOwogIGlmKCFnZXRMb2NhbFRpbWUoJnRpbWVpbmZvKSkKICB7CiAgICBTZXJpYWwucHJpbnRsbigiRmFpbGVkIHRvIG9idGFpbiB0aW1lIik7CiAgICByZXR1cm4gOyAKICB9CiAgLy9TZXJpYWwucHJpbnRsbigmdGltZWluZm8sIiVGICVUICVBIikgOwoKICBvbGVkLmNsZWFyRGlzcGxheSgpOwogIG9sZWQuc2V0VGV4dFNpemUoMik7CiAgb2xlZC5zZXRDdXJzb3IoMCwwKTsKICBvbGVkLnByaW50KCZ0aW1laW5mbywiJUYiKTsKICBvbGVkLnNldFRleHRTaXplKDMpOwogIG9sZWQuc2V0Q3Vyc29yKDAsMjApOwoKICBvbGVkLnByaW50KCZ0aW1laW5mbywiJVQiKTsKICBvbGVkLnNldFRleHRTaXplKDIpOwogIG9sZWQuc2V0Q3Vyc29yKDM1LDQ1KTsKICBvbGVkLnByaW50KCZ0aW1laW5mbywiJUEiKTsKICBvbGVkLmRpc3BsYXkoKTsKfQp2b2lkIHNldHVwKCkgCnsKICBpbml0X29sZWQoKTsKICBwaW5Nb2RlKHJlc2V0UGluLCBJTlBVVF9QVUxMVVApOyAgICAgLy/mjInplK7kuIrmi4novpPlhaXmqKHlvI8o6buY6K6k6auY55S15bmz6L6T5YWlLOaMieS4i+aXtuS4i+aLieaOpeWIsOS9jueUteW5sykKICBTZXJpYWwuYmVnaW4oMTE1MjAwKTsgICAgICAgICAgICAgICAgLy/ms6LnibnnjocKICAKICBMRURpbml0KCk7ICAgICAgICAgICAgICAgICAgICAgICAgICAgLy9MRUTnlKjkuo7mmL7npLpXaUZp54q25oCBCiAgY29ubmVjdFRvV2lGaShjb25uZWN0VGltZU91dF9zKTsgICAgIC8v6L+e5o6ld2lmae+8jOS8oOWFpeeahOaYr3dpZmnov57mjqXnrYnlvoXml7bpl7QxNXMKfQogCnZvaWQgbG9vcCgpIAp7CiAgaWYgKCFkaWdpdGFsUmVhZChyZXNldFBpbikpIC8v6ZW/5oyJNeenkihQMCnmuIXpmaTnvZHnu5zphY3nva7kv6Hmga8KICB7CiAgICBkZWxheSg1MDAwKTsgICAgICAgICAgICAgIC8v5ZOI5ZOI5ZOI5ZOI77yM6L+Z5qC35LiN5YeG56GuCiAgICBpZiAoIWRpZ2l0YWxSZWFkKHJlc2V0UGluKSkgCiAgICB7CiAgICAgIFNlcmlhbC5wcmludGxuKCJcbuaMiemUruW3sumVv+aMiTXnp5Is5q2j5Zyo5riF56m6572R57uc6L+e5L+d5a2Y5o6l5L+h5oGvLiIpOwogICAgICBvbGVkLmNsZWFyRGlzcGxheSgpOwogICAgICBvbGVkLnNldEN1cnNvcigwLDApOwogICAgICBvbGVkLnByaW50ZigicmVzdGFydCEhISBieWUgIik7CiAgICAgIG9sZWQuZGlzcGxheSgpOwogICAgICByZXN0b3JlV2lGaSgpOyAgICAgLy/liKDpmaTkv53lrZjnmoR3aWZp5L+h5oGvCiAgICAgIEVTUC5yZXN0YXJ0KCk7ICAgICAgICAgICAgICAvL+mHjeWQr+WkjeS9jWVzcDMyCiAgICAgIFNlcmlhbC5wcmludGxuKCLlt7Lph43lkK/orr7lpIcuIik7CiAgICB9CiAgfQogIGNoZWNrRE5TX0hUVFAoKTsgICAgICAgICAgICAgICAgICAvL+ajgOa1i+WuouaIt+err0ROUyZIVFRQ6K+35rGC77yM5Lmf5bCx5piv5qOA5p+l6YWN572R6aG16Z2i6YKj6YOo5YiGCiAgY2hlY2tDb25uZWN0KHRydWUpOyAgICAgICAgICAgICAgIC8v5qOA5rWL572R57uc6L+e5o6l54q25oCB77yM5Y+C5pWwdHJ1ZeihqOekuuWmguaenOaWreW8gOmHjeaWsOi/nuaOpQogIGlmKFdpRmkuc3RhdHVzKCkgPT0gV0xfQ09OTkVDVEVEKQogIHsgcHJpbnRMb2NhbHRpbWUoKTt9CiAKICBkZWxheSgzMCk7IAp9
+#include "WiFiUser.h"
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#include <string>
+const int resetPin = 32;                    //设置重置按键引脚,用于删除WiFi信息
+int connectTimeOut_s = 10;                 //WiFi连接超时时间，单位秒
+Adafruit_SSD1306 oled(128,64,&Wire);
+const char *ntpServer = "pool.ntp.org";
+const long gmtOffset_sec = 8 * 3600;
+const int daylightOffset_sec = 0;
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(3);                   //字体： 1：6x8 2:12x16 3:18x24
+}
+void printLocaltime()
+{
+  configTime(gmtOffset_sec,daylightOffset_sec,ntpServer);
+  struct tm timeinfo;
+  if(!getLocalTime(&timeinfo))
+  {
+    Serial.println("Failed to obtain time");
+    return ; 
+  }
+  //Serial.println(&timeinfo,"%F %T %A") ;
+
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setCursor(0,0);
+  oled.print(&timeinfo,"%F");
+  oled.setTextSize(3);
+  oled.setCursor(0,20);
+
+  oled.print(&timeinfo,"%T");
+  oled.setTextSize(2);
+  oled.setCursor(35,45);
+  oled.print(&timeinfo,"%A");
+  oled.display();
+}
+void setup() 
+{
+  init_oled();
+  pinMode(resetPin, INPUT_PULLUP);     //按键上拉输入模式(默认高电平输入,按下时下拉接到低电平)
+  Serial.begin(115200);                //波特率
+  
+  LEDinit();                           //LED用于显示WiFi状态
+  connectToWiFi(connectTimeOut_s);     //连接wifi，传入的是wifi连接等待时间15s
+}
+ 
+void loop() 
+{
+  if (!digitalRead(resetPin)) //长按5秒(P0)清除网络配置信息
+  {
+    delay(5000);              //哈哈哈哈，这样不准确
+    if (!digitalRead(resetPin)) 
+    {
+      Serial.println("\n按键已长按5秒,正在清空网络连保存接信息.");
+      oled.clearDisplay();
+      oled.setCursor(0,0);
+      oled.printf("restart!!! bye ");
+      oled.display();
+      restoreWiFi();     //删除保存的wifi信息
+      ESP.restart();              //重启复位esp32
+      Serial.println("已重启设备.");
+    }
+  }
+  checkDNS_HTTP();                  //检测客户端DNS&HTTP请求，也就是检查配网页面那部分
+  checkConnect(true);               //检测网络连接状态，参数true表示如果断开重新连接
+  if(WiFi.status() == WL_CONNECTED)
+  { printLocaltime();}
+ 
+  delay(30); 
+}
