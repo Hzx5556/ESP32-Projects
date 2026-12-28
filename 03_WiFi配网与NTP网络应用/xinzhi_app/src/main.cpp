@@ -1,1 +1,193 @@
-I2luY2x1ZGUgPEFyZHVpbm8uaD4KI2luY2x1ZGUgPEhUVFBDbGllbnQuaD4KI2luY2x1ZGUgPEFyZHVpbm9Kc29uLmg+CiNpbmNsdWRlIDxXaUZpLmg+CiNpbmNsdWRlIDxXaXJlLmg+CiNpbmNsdWRlIDxBZGFmcnVpdF9HRlguaD4KI2luY2x1ZGUgPEFkYWZydWl0X1NTRDEzMDYuaD4KI2luY2x1ZGUgPHN0cmluZz4KY29uc3QgY2hhciAqIElEID0gIllPVVJfV0lGSV9TU0lEIiA7IApjb25zdCBjaGFyICogcGFzc3dvcmQgPSAiWU9VUl9XSUZJX1BBU1NXT1JEIiA7IAoKI2RlZmluZSBEMyAxNCAKI2RlZmluZSBENCAyNyAKI2RlZmluZSBENSAyNiAKI2RlZmluZSBENiAzMyAKI2RlZmluZSBzdzEgMzIKI2RlZmluZSBzdzIgMzkgCmNvbnN0IHVuc2lnbmVkIGNoYXIgaGFuemlbXVszMl0gPSAgICAgICAgICAvLyDmuKnmub/luqblhYnnhaflvIDlhbPnga/ms6HliJ3lp4vljJbkuK0KewogIHsweDAwLDB4MDQsMHg3QywweEZFLDB4NDQsMHg4NCwweDQ4LDB4ODQsCiAgICAgIDB4NDgsMHg4NCwweDUwLDB4RkMsMHg0OCwweDg0LDB4NDgsMHg4NCwKICAgICAgMHg0NCwweDg0LDB4NDQsMHhGQywweDQ0LDB4ODQsMHg2OCwweDg0LAogICAgICAweDUxLDB4MDQsMHg0MSwweDA0LDB4NDIsMHgxNCwweDQ0LDB4MDh9LAp9OwpBZGFmcnVpdF9TU0QxMzA2IG9sZWQoMTI4LDY0LCZXaXJlKTsKdm9pZCBpbml0X29sZWQoKQp7CiAgV2lyZS5iZWdpbigyMSwyMiwxMDAwMDApOyAgICAgICAgICAgICAgLy/liJ3lp4vljJZJSUMKICBvbGVkLmJlZ2luKFNTRDEzMDZfU1dJVENIQ0FQVkNDLDB4M0MpOyAvL+WIneWni+WMlk9MRUQKICBvbGVkLmNsZWFyRGlzcGxheSgpOyAgICAgICAgICAgICAgICAgICAvL+a4heepuuaYvuekuuWGheWtmAogIG9sZWQuc2V0VGV4dENvbG9yKFNTRDEzMDZfV0hJVEUpOyAgICAgIC8v6K6+572u5pi+56S66aKc6ImyCiAgb2xlZC5zZXRUZXh0U2l6ZSgzKTsgICAgICAgICAgICAgICAgICAgLy/lrZfkvZPvvJogMe+8mjZ4OCAyOjEyeDE2IDM6MTh4MjQKfQp2b2lkIGluaXRfaW8oKQp7CiAgcGluTW9kZShEMyxPVVRQVVQpOwogIHBpbk1vZGUoRDQsT1VUUFVUKTsKICBwaW5Nb2RlKEQ1LE9VVFBVVCk7CiAgcGluTW9kZShENixPVVRQVVQpOwogIHBpbk1vZGUoMTIsT1VUUFVUKTsKICBwaW5Nb2RlKHN3MSxJTlBVVF9QVUxMVVApOwogIHBpbk1vZGUoc3cyLElOUFVUX1BVTExVUCk7Cgp9ClN0cmluZyBBUEkgPSAiWU9VUl9TRU5JVkVSU0VfQVBJX0tFWSIgOyAKU3RyaW5nIFdlYXRoZXJVUmwgPSAiIiA7IApTdHJpbmcgY2l0eSA9ICLkvZvlsbEiIDsgClN0cmluZyB1cmxfeGluemhpID0gIiI7ClN0cmluZyBXZWF0aGVyID0gIjAiOwpjb25zdCBjaGFyICpudHBTZXJ2ZXIgPSAicG9vbC5udHAub3JnIjsKY29uc3QgbG9uZyBnbXRPZmZzZXRfc2VjID0gOCAqIDM2MDA7CmNvbnN0IGludCBkYXlsaWdodE9mZnNldF9zZWMgPSAwOwoKSFRUUENsaWVudCBodHRwOwogClN0cmluZyBHaXRVUkwoU3RyaW5nIGFwaSxTdHJpbmcgY2l0eSkKewogIHVybF94aW56aGkgPSAgImh0dHBzOi8vYXBpLnNlbml2ZXJzZS5jb20vdjMvd2VhdGhlci9ub3cuanNvbj9rZXk9IjsKICB1cmxfeGluemhpICs9IGFwaTsKICB1cmxfeGluemhpICs9ICImbG9jYXRpb249IjsKICB1cmxfeGluemhpICs9IGNpdHk7CiAgdXJsX3hpbnpoaSArPSAiJmxhbmd1YWdlPXpoLUhhbnMmdW5pdD1jIjsKICByZXR1cm4gdXJsX3hpbnpoaTsKfQp2b2lkIHByaW50TG9jYWx0aW1lKCkKewogIGNvbmZpZ1RpbWUoZ210T2Zmc2V0X3NlYyxkYXlsaWdodE9mZnNldF9zZWMsbnRwU2VydmVyKTsKICBzdHJ1Y3QgdG0gdGltZWluZm87CiAgaWYoIWdldExvY2FsVGltZSgmdGltZWluZm8pKQogIHsKICAgIFNlcmlhbC5wcmludGxuKCJGYWlsZWQgdG8gb2J0YWluIHRpbWUiKTsKICAgIHJldHVybiA7IAogIH0KICAvL1NlcmlhbC5wcmludGxuKCZ0aW1laW5mbywiJUYgJVQgJUEiKSA7CgogIG9sZWQuY2xlYXJEaXNwbGF5KCk7CiAgb2xlZC5zZXRUZXh0U2l6ZSgxKTsKICBvbGVkLnNldEN1cnNvcigwLDApOwogIG9sZWQucHJpbnQoJnRpbWVpbmZvLCIlRiIpOwogIG9sZWQuc2V0Q3Vyc29yKDcwLDApOwogIG9sZWQucHJpbnQoJnRpbWVpbmZvLCIlVCIpOwogIG9sZWQuc2V0Q3Vyc29yKDAsMTApOwogIG9sZWQucHJpbnQoJnRpbWVpbmZvLCIlQSIpOwogIG9sZWQuc2V0Q3Vyc29yKDYwLDEwKTsKICBvbGVkLnByaW50ZigiY2l0eTpjaGluYV9mb3NoYW4iKTsKICAvL29sZWQuZGlzcGxheSgpOwp9CmludCB0ZW1wID0gMCA7IAppbnQgd2VhID0gMCA7IApTdHJpbmcgIGxhc3R1cGRhdGUgPSJsYXN0dXBkYXRlLi5pbmciIDsgCnZvaWQgUGFyc2VXZWF0aGVyKFN0cmluZyB1cmwpCnsgIAogIER5bmFtaWNKc29uRG9jdW1lbnQgZG9jKDEwMjQpOyAvL+WIhumFjeWGheWtmCzliqjvv70/CiAgaHR0cC5iZWdpbih1cmwpOwogCiAgaW50IGh0dHBHZXQgPSBodHRwLkdFVCgpOwogIGlmKGh0dHBHZXQgPiAwKQogIHsKICAgIFNlcmlhbC5wcmludGYoIkhUVFBHRVQgaXMgJWQiLGh0dHBHZXQpOwogICAgCiAgICBpZihodHRwR2V0ID09IEhUVFBfQ09ERV9PSykKICAgIHsKICAgICAgU3RyaW5nIGpzb24gPSBodHRwLmdldFN0cmluZygpOwogICAgICBTZXJpYWwucHJpbnRsbihqc29uKTsKICAgICAgCiAgICAgIGRlc2VyaWFsaXplSnNvbihkb2MsIGpzb24pOwogICAgICAKICAgICAgV2VhdGhlciA9IGRvY1sicmVzdWx0cyJdWzBdWyJub3ciXVsidGV4dCJdLmFzPFN0cmluZz4oKTsgCgogICAgICBKc29uT2JqZWN0IG5vdyA9IGRvY1sicmVzdWx0cyJdWzBdWyJub3ciXSA7IAogICAgICB3ZWEgPSBub3dbImNvZGUiXS5hczxpbnQ+KCk7CiAgICAgIHRlbXAgPSAgbm93WyJ0ZW1wZXJhdHVyZSJdLmFzPGludD4oKTsKICAgICAgbGFzdHVwZGF0ZSA9IGRvY1sicmVzdWx0cyJdWzBdWyJsYXN0X3VwZGF0ZSJdLmFzPFN0cmluZz4oKTsgCgogICAgICBTZXJpYWwucHJpbnQoIuWkqeawlDoiKTsKICAgICAgU2VyaWFsLnByaW50bG4od2VhKTsKCiAgICAgIFNlcmlhbC5wcmludCgi5rip5bqmOiIpOwogICAgICBTZXJpYWwucHJpbnRsbih0ZW1wKTsKCiAgICAgIFNlcmlhbC5wcmludCgi5LiK5qyh5pu05paw5pe26Ze0OiIpOwogICAgICBTZXJpYWwucHJpbnRsbihsYXN0dXBkYXRlKTsKCiAgICB9CiAgICBlbHNlCiAgICB7CiAgICAgIFNlcmlhbC5wcmludGYoIkVSUk9SMSEhIik7CiAgICB9CiAgfQogIGVsc2UKICB7CiAgICBTZXJpYWwucHJpbnRmKCJFUlJPUjIhISIpOwogIH0KICBodHRwLmVuZCgpOwp9Cgp2b2lkIHdpZmlfY29ubmVjdCgpCnsKICAgIFdpRmkubW9kZShXSUZJX1NUQSkgOwogICAgV2lGaS5zZXRBdXRvUmVjb25uZWN0KHRydWUpOwogICAgV2lGaS5iZWdpbihJRCxwYXNzd29yZCkgOyAKICAgIHdoaWxlKCFXaUZpLmlzQ29ubmVjdGVkKCkpCiAgICB7CiAgICAgICAgZGlnaXRhbFdyaXRlKEQ2LCFkaWdpdGFsUmVhZChENikpOwogICAgICAgIGRlbGF5KDIwMCk7CiAgICAgICAgU2VyaWFsLnByaW50KCIuIikgOwogICAgfQogICAgZGlnaXRhbFdyaXRlKEQ2LEhJR0gpOwogICAgU2VyaWFsLnByaW50bG4oIldpZmlfY29ubmVjdF9zdWNjZXNzZnVsISEiKTsKfQppbnQgc3VtID0gMCA7IAp1bnNpZ25lZCBpbnQgY291bnQgPSAwIDsKdm9pZCBzZXR1cCgpIHsKICAgIFNlcmlhbC5iZWdpbig5NjAwKTsKICAgIGluaXRfaW8oKTsKICAgIHdpZmlfY29ubmVjdCgpOwogICAgV2VhdGhlclVSbCA9IEdpdFVSTChBUEksY2l0eSkgOyAKICAgIGluaXRfb2xlZCgpOwoKfQp2b2lkIGxvb3AoKSB7CiAgICBjb3VudCArKyA7CiAgICBkZWxheSg1MDApOwogICAgZGlnaXRhbFdyaXRlKEQzLCFkaWdpdGFsUmVhZChEMykpOwogICAgaWYoY291bnQlMiA9PSAwICkKICAgIHsKICAgICAgcHJpbnRMb2NhbHRpbWUoKTsKICAgICAgb2xlZC5zZXRDdXJzb3IoMCwzMCk7CiAgICAgIG9sZWQucHJpbnRmKCJ0ZW1wICAgIDolZCIsdGVtcCk7CiAgICAgIG9sZWQuc2V0Q3Vyc29yKDAsNDApOwogICAgICBvbGVkLnByaW50KGxhc3R1cGRhdGUpOwogICAgICBpZiAod2VhID09IDkpCiAgICAgIHsKICAgICAgICBvbGVkLmRyYXdCaXRtYXAoODAsMjAsaGFuemlbMF0sMTYsMTYsMSk7CiAgICAgIH0KICAgICAgb2xlZC5kaXNwbGF5KCk7CgogICAgfQogICAgaWYgKGNvdW50ID09IDYwKQogICAgewogICAgZGlnaXRhbFdyaXRlKEQ1LEhJR0gpOwogICAgUGFyc2VXZWF0aGVyKFdlYXRoZXJVUmwpOwogICAgU2VyaWFsLnByaW50bG4oV2VhdGhlcik7CiAgICBTZXJpYWwucHJpbnQoIuaJp+ihjOasoeaVsCIpOwogICAgU2VyaWFsLnByaW50bG4oc3VtKTsKICAgIHN1bSArKzsKICAgIGRpZ2l0YWxXcml0ZShENSxMT1cpOwogICAgY291bnQgPSAwIDsgCiAgICB9CiAgICAKfQoKCg==
+#include <Arduino.h>
+#include <HTTPClient.h>
+#include <ArduinoJson.h>
+#include <WiFi.h>
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#include <string>
+const char * ID = "YOUR_WIFI_SSID" ; 
+const char * password = "YOUR_WIFI_PASSWORD" ; 
+
+#define D3 14 
+#define D4 27 
+#define D5 26 
+#define D6 33 
+#define sw1 32
+#define sw2 39 
+const unsigned char hanzi[][32] =          // 温湿度光照开关灯泡初始化中
+{
+  {0x00,0x04,0x7C,0xFE,0x44,0x84,0x48,0x84,
+      0x48,0x84,0x50,0xFC,0x48,0x84,0x48,0x84,
+      0x44,0x84,0x44,0xFC,0x44,0x84,0x68,0x84,
+      0x51,0x04,0x41,0x04,0x42,0x14,0x44,0x08},
+};
+Adafruit_SSD1306 oled(128,64,&Wire);
+void init_oled()
+{
+  Wire.begin(21,22,100000);              //初始化IIC
+  oled.begin(SSD1306_SWITCHCAPVCC,0x3C); //初始化OLED
+  oled.clearDisplay();                   //清空显示内存
+  oled.setTextColor(SSD1306_WHITE);      //设置显示颜色
+  oled.setTextSize(3);                   //字体： 1：6x8 2:12x16 3:18x24
+}
+void init_io()
+{
+  pinMode(D3,OUTPUT);
+  pinMode(D4,OUTPUT);
+  pinMode(D5,OUTPUT);
+  pinMode(D6,OUTPUT);
+  pinMode(12,OUTPUT);
+  pinMode(sw1,INPUT_PULLUP);
+  pinMode(sw2,INPUT_PULLUP);
+
+}
+String API = "YOUR_SENIVERSE_API_KEY" ; 
+String WeatherURl = "" ; 
+String city = "佛山" ; 
+String url_xinzhi = "";
+String Weather = "0";
+const char *ntpServer = "pool.ntp.org";
+const long gmtOffset_sec = 8 * 3600;
+const int daylightOffset_sec = 0;
+
+HTTPClient http;
+ 
+String GitURL(String api,String city)
+{
+  url_xinzhi =  "https://api.seniverse.com/v3/weather/now.json?key=";
+  url_xinzhi += api;
+  url_xinzhi += "&location=";
+  url_xinzhi += city;
+  url_xinzhi += "&language=zh-Hans&unit=c";
+  return url_xinzhi;
+}
+void printLocaltime()
+{
+  configTime(gmtOffset_sec,daylightOffset_sec,ntpServer);
+  struct tm timeinfo;
+  if(!getLocalTime(&timeinfo))
+  {
+    Serial.println("Failed to obtain time");
+    return ; 
+  }
+  //Serial.println(&timeinfo,"%F %T %A") ;
+
+  oled.clearDisplay();
+  oled.setTextSize(1);
+  oled.setCursor(0,0);
+  oled.print(&timeinfo,"%F");
+  oled.setCursor(70,0);
+  oled.print(&timeinfo,"%T");
+  oled.setCursor(0,10);
+  oled.print(&timeinfo,"%A");
+  oled.setCursor(60,10);
+  oled.printf("city:china_foshan");
+  //oled.display();
+}
+int temp = 0 ; 
+int wea = 0 ; 
+String  lastupdate ="lastupdate..ing" ; 
+void ParseWeather(String url)
+{  
+  DynamicJsonDocument doc(1024); //分配内存,动�?
+  http.begin(url);
+ 
+  int httpGet = http.GET();
+  if(httpGet > 0)
+  {
+    Serial.printf("HTTPGET is %d",httpGet);
+    
+    if(httpGet == HTTP_CODE_OK)
+    {
+      String json = http.getString();
+      Serial.println(json);
+      
+      deserializeJson(doc, json);
+      
+      Weather = doc["results"][0]["now"]["text"].as<String>(); 
+
+      JsonObject now = doc["results"][0]["now"] ; 
+      wea = now["code"].as<int>();
+      temp =  now["temperature"].as<int>();
+      lastupdate = doc["results"][0]["last_update"].as<String>(); 
+
+      Serial.print("天气:");
+      Serial.println(wea);
+
+      Serial.print("温度:");
+      Serial.println(temp);
+
+      Serial.print("上次更新时间:");
+      Serial.println(lastupdate);
+
+    }
+    else
+    {
+      Serial.printf("ERROR1!!");
+    }
+  }
+  else
+  {
+    Serial.printf("ERROR2!!");
+  }
+  http.end();
+}
+
+void wifi_connect()
+{
+    WiFi.mode(WIFI_STA) ;
+    WiFi.setAutoReconnect(true);
+    WiFi.begin(ID,password) ; 
+    while(!WiFi.isConnected())
+    {
+        digitalWrite(D6,!digitalRead(D6));
+        delay(200);
+        Serial.print(".") ;
+    }
+    digitalWrite(D6,HIGH);
+    Serial.println("Wifi_connect_successful!!");
+}
+int sum = 0 ; 
+unsigned int count = 0 ;
+void setup() {
+    Serial.begin(9600);
+    init_io();
+    wifi_connect();
+    WeatherURl = GitURL(API,city) ; 
+    init_oled();
+
+}
+void loop() {
+    count ++ ;
+    delay(500);
+    digitalWrite(D3,!digitalRead(D3));
+    if(count%2 == 0 )
+    {
+      printLocaltime();
+      oled.setCursor(0,30);
+      oled.printf("temp    :%d",temp);
+      oled.setCursor(0,40);
+      oled.print(lastupdate);
+      if (wea == 9)
+      {
+        oled.drawBitmap(80,20,hanzi[0],16,16,1);
+      }
+      oled.display();
+
+    }
+    if (count == 60)
+    {
+    digitalWrite(D5,HIGH);
+    ParseWeather(WeatherURl);
+    Serial.println(Weather);
+    Serial.print("执行次数");
+    Serial.println(sum);
+    sum ++;
+    digitalWrite(D5,LOW);
+    count = 0 ; 
+    }
+    
+}
+
+
